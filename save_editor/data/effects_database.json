@@ -1,0 +1,455 @@
+{
+  "game": "Stupid Never Dies",
+  "version": "2.3",
+  "date": "2026-10-26",
+  "entries": [
+    {
+      "effect_id": "Equipment.Effect.00_Active.0009_CircualSaw",
+      "condition_id": "None",
+      "name": "Circular saw",
+      "category": "Active action",
+      "simple_description": "An OT active attack that uses a circular saw.",
+      "activation": "Action / no saved trigger",
+      "activation_detail": "There is no saved trigger tag; the action may be manually activated.",
+      "limitations": "Its exact damage and cooldown remain unmeasured.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 2,
+      "saves_observed": [
+        4,
+        5
+      ],
+      "saved_levels": [
+        -1
+      ],
+      "examples": [
+        "Left arm / CircualSaw / Rare",
+        "Left arm / CircualSaw / Uncommon"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.00_Active.0004_HomingMissile",
+      "condition_id": "None",
+      "name": "Homing missile",
+      "category": "Active action",
+      "simple_description": "Provides a homing-missile combat action.",
+      "activation": "Action / no saved trigger",
+      "activation_detail": "There is no saved trigger tag; the action may be manually activated.",
+      "limitations": "This is an active ability, not an automatic item-drop bonus.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 1,
+      "saves_observed": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "saved_levels": [
+        -1
+      ],
+      "examples": [
+        "Left arm / MissileLauncher / Uncommon"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.00_Active.0011_ReflectiveBeamBarrier",
+      "condition_id": "None",
+      "name": "Reflective beam barrier",
+      "category": "Active action",
+      "simple_description": "An active defensive OT action involving a beam-reflecting barrier.",
+      "activation": "Action / no saved trigger",
+      "activation_detail": "There is no saved trigger tag; the action may be manually activated.",
+      "limitations": "Exact damage, duration and deflection behaviour need verification inside the game.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 2,
+      "saves_observed": [
+        4,
+        5
+      ],
+      "saved_levels": [
+        -1
+      ],
+      "examples": [
+        "Left arm / ReflectiveBeamBarrier / Rare",
+        "Left arm / ReflectiveBeamBarrier / Uncommon"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.00_Active.0001_SwordAction",
+      "condition_id": "None",
+      "name": "Sword attack",
+      "category": "Active action",
+      "simple_description": "Provides a sword-based combat action.",
+      "activation": "Action / no saved trigger",
+      "activation_detail": "There is no saved trigger tag; the action may be manually activated.",
+      "limitations": "This is an active ability, not a passive combat stat.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 2,
+      "saves_observed": [
+        3,
+        4,
+        5
+      ],
+      "saved_levels": [
+        -1
+      ],
+      "examples": [
+        "Left arm / Sword / Rare",
+        "Left arm / Sword / Uncommon"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.02_Automatic.0201_IcicleDrop",
+      "condition_id": "Equipment.EffectCondition.07_Event.0706_OnPlayerStatusEffectApplied",
+      "name": "Icicle drop",
+      "category": "Automatic skill",
+      "simple_description": "An automatic ice-related effect with a saved activation trigger.",
+      "activation": "When you receive a status effect",
+      "activation_detail": "Game ID indicates activation when a status effect is applied to the PLAYER.",
+      "limitations": "The file indicates a trigger when the PLAYER receives a status effect; confirm exact behaviour in-game.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 1,
+      "saves_observed": [
+        3,
+        4,
+        5
+      ],
+      "saved_levels": [
+        -1
+      ],
+      "examples": [
+        "Head / Data10 / Rare"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.08_General.0810_AttackUp_always",
+      "condition_id": "Equipment.EffectCondition.06_Env.0601_InStageNoon",
+      "name": "Attack boost",
+      "category": "Damage",
+      "simple_description": "May increase attack power while its saved condition is satisfied.",
+      "activation": "During daytime stage",
+      "activation_detail": "Requires the game stage to meet its daylight/noon condition.",
+      "limitations": "Despite the internal name saying always, these items have specific low-HP or daytime conditions; do not assume the effect works constantly.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 1,
+      "saves_observed": [
+        5
+      ],
+      "saved_levels": [
+        14
+      ],
+      "examples": [
+        "Legs / Data16 / Uncommon"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.08_General.0810_AttackUp_always",
+      "condition_id": "Equipment.EffectCondition.01_PLStatus.0113_InHitPointLess",
+      "name": "Attack boost",
+      "category": "Damage",
+      "simple_description": "May increase attack power while its saved condition is satisfied.",
+      "activation": "When health is low",
+      "activation_detail": "Applies only while the saved low-health condition is satisfied; threshold is unknown.",
+      "limitations": "Despite the internal name saying always, these items have specific low-HP or daytime conditions; do not assume the effect works constantly.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 1,
+      "saves_observed": [
+        5
+      ],
+      "saved_levels": [
+        16
+      ],
+      "examples": [
+        "Right arm / Data16 / Uncommon"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.08_General.0802_CriticalRateUp",
+      "condition_id": "Equipment.EffectCondition.03_PLAttack.0304_InInstantSkillAttack",
+      "name": "Critical-hit chance",
+      "category": "Damage",
+      "simple_description": "May make your attacks score critical hits more often.",
+      "activation": "During an Instant Skill attack",
+      "activation_detail": "Only expected to work when the saved Instant Skill attack condition is met.",
+      "limitations": "A higher critical chance is different from stronger critical damage. No exact percentage is known.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 2,
+      "saves_observed": [
+        4,
+        5
+      ],
+      "saved_levels": [
+        7,
+        10
+      ],
+      "examples": [
+        "Legs / Data13 / Common",
+        "Legs / Data16 / Rare"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.08_General.0802_CriticalRateUp",
+      "condition_id": "Equipment.EffectCondition.03_PLAttack.0303_InOTActiveSkillAttack",
+      "name": "Critical-hit chance",
+      "category": "Damage",
+      "simple_description": "May make your attacks score critical hits more often.",
+      "activation": "While using an OT active skill",
+      "activation_detail": "Expected to apply to attacks classified as OT active skills.",
+      "limitations": "A higher critical chance is different from stronger critical damage. No exact percentage is known.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 3,
+      "saves_observed": [
+        4,
+        5
+      ],
+      "saved_levels": [
+        6,
+        10
+      ],
+      "examples": [
+        "Head / Data19 / Common",
+        "Legs / Data02 / Common",
+        "Right arm / Data03 / Uncommon"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.08_General.1081_CriticalAddDmgBuff_Z",
+      "condition_id": "Equipment.EffectCondition.09_Special.0901_InConstantBuff",
+      "name": "Critical-hit damage",
+      "category": "Damage",
+      "simple_description": "May increase the DAMAGE of attacks that already land a critical hit.",
+      "activation": "While equipped",
+      "activation_detail": "A constant-buff condition; expected to remain active while the relevant item is equipped.",
+      "limitations": "Not the same as critical-hit chance. The amount and formula are not established.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 11,
+      "saves_observed": [
+        3,
+        4,
+        5
+      ],
+      "saved_levels": [
+        6,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "examples": [
+        "Head / Data02 / Common",
+        "Head / Data10 / Rare",
+        "Left arm / Sword / Rare",
+        "Legs / Data01 / Common",
+        "Legs / Data16 / Common",
+        "Legs / Data28 / Common",
+        "Right arm / Data02 / Common",
+        "Right arm / Data19 / Common"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.08_General.1083_DropRateAdditive_Z",
+      "condition_id": "Equipment.EffectCondition.09_Special.0901_InConstantBuff",
+      "name": "Item drop rate",
+      "category": "Loot",
+      "simple_description": "May increase the chance of receiving an item when a drop is rolled.",
+      "activation": "While equipped",
+      "activation_detail": "A constant-buff condition; expected to remain active while the relevant item is equipped.",
+      "limitations": "In your earlier test, Amethyst O-0008 displayed “Item Drop Rate +30” even after its saved effect level changed from 8 to 100. Actual probabilities and caps are NOT established.",
+      "evidence": "In-game screenshot + save record",
+      "latest_save_count": 19,
+      "saves_observed": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "saved_levels": [
+        4,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        99,
+        100
+      ],
+      "examples": [
+        "Head / Data03 / Common",
+        "Head / Data11 / Common",
+        "Left arm / Sword / Uncommon",
+        "Legs / Data01 / Uncommon",
+        "Legs / Data03 / Common",
+        "Legs / Data13 / Common",
+        "Legs / Data13 / Uncommon",
+        "Legs / Data16 / Rare",
+        "Legs / Data19 / Common"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.08_General.1080_BiteGaugeHeal_Z",
+      "condition_id": "Equipment.EffectCondition.09_Special.0901_InConstantBuff",
+      "name": "Bite-gauge recovery",
+      "category": "Resource",
+      "simple_description": "May restore or improve a Bite-related resource.",
+      "activation": "While equipped",
+      "activation_detail": "A constant-buff condition; expected to remain active while the relevant item is equipped.",
+      "limitations": "The internal name is ambiguous: whether it restores health, gauge or both needs an in-game check.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 5,
+      "saves_observed": [
+        4,
+        5
+      ],
+      "saved_levels": [
+        6,
+        16,
+        19,
+        20,
+        21
+      ],
+      "examples": [
+        "Head / Data03 / Common",
+        "Left arm / CircualSaw / Rare",
+        "Left arm / ReflectiveBeamBarrier / Rare",
+        "Legs / Data13 / Common",
+        "Right arm / Data02 / Common"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.08_General.1079_BiteGaugeHeal_C3",
+      "condition_id": "Equipment.EffectCondition.07_Event.0702_OnCrazyDashCounterRepelSuccessful",
+      "name": "Conditional Bite-gauge recovery",
+      "category": "Resource",
+      "simple_description": "Appears to restore or affect the Bite gauge when its specified trigger happens.",
+      "activation": "After a successful Crazy Dash counter",
+      "activation_detail": "Triggered by a successful counter or repel associated with Crazy Dash.",
+      "limitations": "Despite the word Heal, the exact resource changed and effect amount are not yet confirmed in-game.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 2,
+      "saves_observed": [
+        4,
+        5
+      ],
+      "saved_levels": [
+        9
+      ],
+      "examples": [
+        "Head / Data19 / Uncommon",
+        "Legs / Data01 / Rare"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.08_General.1079_BiteGaugeHeal_C3",
+      "condition_id": "Equipment.EffectCondition.04_PLAction.0403_OnStyleSkillActivated",
+      "name": "Conditional Bite-gauge recovery",
+      "category": "Resource",
+      "simple_description": "Appears to restore or affect the Bite gauge when its specified trigger happens.",
+      "activation": "After using a Style Skill",
+      "activation_detail": "The effect is linked to Style Skill activation.",
+      "limitations": "Despite the word Heal, the exact resource changed and effect amount are not yet confirmed in-game.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 1,
+      "saves_observed": [
+        4,
+        5
+      ],
+      "saved_levels": [
+        9
+      ],
+      "examples": [
+        "Legs / Data01 / Uncommon"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.08_General.1079_BiteGaugeHeal_C3",
+      "condition_id": "Equipment.EffectCondition.07_Event.0701_OnLevelUp",
+      "name": "Conditional Bite-gauge recovery",
+      "category": "Resource",
+      "simple_description": "Appears to restore or affect the Bite gauge when its specified trigger happens.",
+      "activation": "When you level up",
+      "activation_detail": "Triggered by the level-up event, not necessarily a permanent buff.",
+      "limitations": "Despite the word Heal, the exact resource changed and effect amount are not yet confirmed in-game.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 2,
+      "saves_observed": [
+        4,
+        5
+      ],
+      "saved_levels": [
+        9,
+        15
+      ],
+      "examples": [
+        "Legs / Data13 / Uncommon",
+        "Right arm / Data03 / Uncommon"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.08_General.1085_DamageCutBuffPL_Z",
+      "condition_id": "Equipment.EffectCondition.09_Special.0901_InConstantBuff",
+      "name": "Damage reduction",
+      "category": "Survival",
+      "simple_description": "May reduce incoming damage while its condition is active.",
+      "activation": "While equipped",
+      "activation_detail": "A constant-buff condition; expected to remain active while the relevant item is equipped.",
+      "limitations": "No confirmed reduction percentage or damage type.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 6,
+      "saves_observed": [
+        4,
+        5
+      ],
+      "saved_levels": [
+        3,
+        4,
+        5
+      ],
+      "examples": [
+        "Head / Data19 / Uncommon",
+        "Legs / Data01 / Common",
+        "Legs / Data01 / Rare",
+        "Right arm / Data16 / Uncommon",
+        "Right arm / Data19 / Common"
+      ]
+    },
+    {
+      "effect_id": "Equipment.Effect.08_General.1084_MaxHPUpBuff_Z",
+      "condition_id": "Equipment.EffectCondition.09_Special.0901_InConstantBuff",
+      "name": "Maximum health",
+      "category": "Survival",
+      "simple_description": "May increase your maximum HP while the bonus is active.",
+      "activation": "While equipped",
+      "activation_detail": "A constant-buff condition; expected to remain active while the relevant item is equipped.",
+      "limitations": "The exact HP increase and whether it updates immediately are not established.",
+      "evidence": "Recorded in save; mechanics inferred",
+      "latest_save_count": 6,
+      "saves_observed": [
+        3,
+        4,
+        5
+      ],
+      "saved_levels": [
+        5,
+        6,
+        8,
+        11
+      ],
+      "examples": [
+        "Head / Data03 / Common",
+        "Head / Data14 / Common",
+        "Legs / Data01 / Common",
+        "Legs / Data16 / Common",
+        "Legs / Data16 / Rare",
+        "Legs / Data16 / Uncommon"
+      ]
+    }
+  ],
+  "notes": [
+    "Each entry is an observed effect+condition combination, not necessarily a unique effect.",
+    "Level is an internal save value, not the in-game bonus, probability, or percentage.",
+    "A game displaying 12 × Item Drop Rate +30 does not prove bonuses stack.",
+    "Additional effects may exist outside these saves."
+  ]
+}

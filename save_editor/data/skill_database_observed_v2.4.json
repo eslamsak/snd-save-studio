@@ -1,0 +1,842 @@
+{
+  "status": "Sample save observed tags; NOT the full official game skill database",
+  "records": [
+    {
+      "system": "OT Body Hack",
+      "kind": "Active",
+      "name": "Circular saw",
+      "tag": "Equipment.Effect.00_Active.0009_CircualSaw",
+      "trigger": "Action / no saved trigger",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Active",
+      "name": "Homing missile",
+      "tag": "Equipment.Effect.00_Active.0004_HomingMissile",
+      "trigger": "Action / no saved trigger",
+      "observed_count": 3,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Active",
+      "name": "Quick sideways move",
+      "tag": "Equipment.Effect.00_Active.0002_InstantLateralMove",
+      "trigger": "Action / no saved trigger",
+      "observed_count": 3,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Active",
+      "name": "Reflective beam barrier",
+      "tag": "Equipment.Effect.00_Active.0011_ReflectiveBeamBarrier",
+      "trigger": "Action / no saved trigger",
+      "observed_count": 2,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Active",
+      "name": "Sword attack",
+      "tag": "Equipment.Effect.00_Active.0001_SwordAction",
+      "trigger": "Action / no saved trigger",
+      "observed_count": 4,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Makibishi trap",
+      "tag": "Equipment.Effect.02_Automatic.0203_Makibishi",
+      "trigger": "When you receive a status effect",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Makibishi trap",
+      "tag": "Equipment.Effect.02_Automatic.0203_Makibishi",
+      "trigger": "When enemy receives a status effect",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Tracking option",
+      "tag": "Equipment.Effect.02_Automatic.0210_TrackOption",
+      "trigger": "When you receive a status effect",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Tracking option",
+      "tag": "Equipment.Effect.02_Automatic.0210_TrackOption",
+      "trigger": "When player goes down",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Attack boost",
+      "tag": "Equipment.Effect.08_General.0810_AttackUp_always",
+      "trigger": "At full HP",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Attack boost",
+      "tag": "Equipment.Effect.08_General.0810_AttackUp_always",
+      "trigger": "When Bite is unavailable",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Attack boost",
+      "tag": "Equipment.Effect.08_General.0810_AttackUp_always",
+      "trigger": "When health is low",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Attack boost",
+      "tag": "Equipment.Effect.08_General.0810_AttackUp_always",
+      "trigger": "During nighttime stage",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Critical-hit chance",
+      "tag": "Equipment.Effect.08_General.0802_CriticalRateUp",
+      "trigger": "While using an OT active skill",
+      "observed_count": 15,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Critical-hit chance",
+      "tag": "Equipment.Effect.08_General.0802_CriticalRateUp",
+      "trigger": "During an Instant Skill attack",
+      "observed_count": 9,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Critical-hit chance increase",
+      "tag": "Equipment.Effect.08_General.0811_CriticalRateUp_always",
+      "trigger": "When Bite is unavailable",
+      "observed_count": 2,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Critical-hit chance increase",
+      "tag": "Equipment.Effect.08_General.0811_CriticalRateUp_always",
+      "trigger": "During annihilation mission",
+      "observed_count": 2,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Critical-hit chance increase",
+      "tag": "Equipment.Effect.08_General.0811_CriticalRateUp_always",
+      "trigger": "During daytime stage",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Passive",
+      "name": "Critical-hit damage",
+      "tag": "Equipment.Effect.08_General.1081_CriticalAddDmgBuff_Z",
+      "trigger": "While equipped",
+      "observed_count": 23,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Conditional HP recovery",
+      "tag": "Equipment.Effect.08_General.1076_HpRecoveryRate_C3",
+      "trigger": "When you level up",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Conditional HP recovery",
+      "tag": "Equipment.Effect.08_General.1076_HpRecoveryRate_C3",
+      "trigger": "When obtaining an Instant Skill",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "HP recovery on trigger",
+      "tag": "Equipment.Effect.08_General.0804_HpRecoveryRate",
+      "trigger": "After defeating an enemy",
+      "observed_count": 2,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Passive",
+      "name": "Item drop rate",
+      "tag": "Equipment.Effect.08_General.1083_DropRateAdditive_Z",
+      "trigger": "While equipped",
+      "observed_count": 77,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Passive",
+      "name": "Bite-gauge recovery",
+      "tag": "Equipment.Effect.08_General.1080_BiteGaugeHeal_Z",
+      "trigger": "While equipped",
+      "observed_count": 17,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Conditional Bite-gauge recovery",
+      "tag": "Equipment.Effect.08_General.1079_BiteGaugeHeal_C3",
+      "trigger": "After a successful Crazy Dash counter",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Conditional Bite-gauge recovery",
+      "tag": "Equipment.Effect.08_General.1079_BiteGaugeHeal_C3",
+      "trigger": "When obtaining an Instant Skill",
+      "observed_count": 1,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Automatic / conditional",
+      "name": "Crazy Dash protection",
+      "tag": "Equipment.Effect.08_General.0808_CrazyDashDamageReduction",
+      "trigger": "During Crazy Dash",
+      "observed_count": 3,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Passive",
+      "name": "Damage reduction",
+      "tag": "Equipment.Effect.08_General.1085_DamageCutBuffPL_Z",
+      "trigger": "While equipped",
+      "observed_count": 11,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "OT Body Hack",
+      "kind": "Passive",
+      "name": "Maximum health",
+      "tag": "Equipment.Effect.08_General.1084_MaxHPUpBuff_Z",
+      "trigger": "While equipped",
+      "observed_count": 22,
+      "certainty": "Verified exact identifier in save / function inferred from name"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Zombie Style Skill Level Enhancement",
+      "tag": "LevelUpReceipt.Receipt.ZombieStyleSkillLevelEnhancement",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Critical Up",
+      "tag": "LevelUpReceipt.Receipt.CriticalUp",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Attack Up Style Skill",
+      "tag": "LevelUpReceipt.Receipt.AttackUpStyleSkill",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "All Effect Resistance",
+      "tag": "LevelUpReceipt.Receipt.AllEffectResistance",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Attack Up Equipment OT",
+      "tag": "LevelUpReceipt.Receipt.AttackUpEquipmentOT",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Attack Up Normal",
+      "tag": "LevelUpReceipt.Receipt.AttackUpNormal",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Accumulater Up Status Effect",
+      "tag": "LevelUpReceipt.Receipt.AccumulaterUpStatusEffect",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Recovery Speed Up Style Skill",
+      "tag": "LevelUpReceipt.Receipt.RecoverySpeedUpStyleSkill",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Recovery Speed Up Equipment OTActive Skill",
+      "tag": "LevelUpReceipt.Receipt.RecoverySpeedUpEquipmentOTActiveSkill",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Accumulater Up Bite Gauge",
+      "tag": "LevelUpReceipt.Receipt.AccumulaterUpBiteGauge",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Recovery Up Hp",
+      "tag": "LevelUpReceipt.Receipt.RecoveryUpHp",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Activation Damage Relief Crazy Dash",
+      "tag": "LevelUpReceipt.Receipt.ActivationDamageReliefCrazyDash",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "In Boss Enemy Attack Buff",
+      "tag": "LevelUpReceipt.Receipt.InBossEnemyAttackBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Fall Penalty Damage Cut",
+      "tag": "LevelUpReceipt.Receipt.FallPenaltyDamageCut",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Knock Back Value Up",
+      "tag": "LevelUpReceipt.Receipt.KnockBackValueUp",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Wall Damage Up",
+      "tag": "LevelUpReceipt.Receipt.WallDamageUp",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Decrease White Damage Decrease Speed",
+      "tag": "LevelUpReceipt.Receipt.DecreaseWhiteDamageDecreaseSpeed",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Attack Up",
+      "tag": "LevelUpReceipt.Receipt.AttackUp",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "In Elite Enemy Attack Buff",
+      "tag": "LevelUpReceipt.Receipt.InEliteEnemyAttackBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "In Weak Enemy Attack Buff",
+      "tag": "LevelUpReceipt.Receipt.InWeakEnemyAttackBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Defense Buff",
+      "tag": "LevelUpReceipt.Receipt.DefenseBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "In Boss Enemy Defense Buff",
+      "tag": "LevelUpReceipt.Receipt.InBossEnemyDefenseBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "In Elite Enemy Defense Buff",
+      "tag": "LevelUpReceipt.Receipt.InEliteEnemyDefenseBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "In Weak Enemy Defense Buff",
+      "tag": "LevelUpReceipt.Receipt.InWeakEnemyDefenseBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "In Normal Attack Critical Buff",
+      "tag": "LevelUpReceipt.Receipt.InNormalAttackCriticalBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "In Style Skill Critical Buff",
+      "tag": "LevelUpReceipt.Receipt.InStyleSkillCriticalBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "In OTActive Skill Attack Critical Buff",
+      "tag": "LevelUpReceipt.Receipt.InOTActiveSkillAttackCriticalBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "In Player Air Attack Buff",
+      "tag": "LevelUpReceipt.Receipt.InPlayerAirAttackBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "In Player Air Defense Buff",
+      "tag": "LevelUpReceipt.Receipt.InPlayerAirDefenseBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "In Player Air Critical Buff",
+      "tag": "LevelUpReceipt.Receipt.InPlayerAirCriticalBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "On Attack Bite Gauge Rate Buff",
+      "tag": "LevelUpReceipt.Receipt.OnAttackBiteGaugeRateBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "On Crazy Dash Bite Gauge Rate Buff",
+      "tag": "LevelUpReceipt.Receipt.OnCrazyDashBiteGaugeRateBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Increase Buff Remain Time",
+      "tag": "LevelUpReceipt.Receipt.IncreaseBuffRemainTime",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Killjoy",
+      "tag": "LevelUpReceipt.Receipt.Killjoy",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Boss Balrog",
+      "tag": "LevelUpReceipt.Receipt.BossBalrog",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Max HPUp Buff",
+      "tag": "LevelUpReceipt.Receipt.MaxHPUpBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "OTEnergy Value Additive",
+      "tag": "LevelUpReceipt.Receipt.OTEnergyValueAdditive",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Active Skill Enhancement Left Arm Equipment OT",
+      "tag": "LevelUpReceipt.Receipt.ActiveSkillEnhancementLeftArmEquipmentOT",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Granting Attack And Defence Level Up When Hit Point Less",
+      "tag": "LevelUpReceipt.Receipt.GrantingAttackAndDefenceLevelUpWhenHitPointLess",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Zombie Style Zombie Shout",
+      "tag": "LevelUpReceipt.Receipt.ZombieStyleZombieShout",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Auto Skill Enhancement Leg Equipment OT",
+      "tag": "LevelUpReceipt.Receipt.AutoSkillEnhancementLegEquipmentOT",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Level Card Luck Up",
+      "tag": "LevelUpReceipt.Receipt.LevelCardLuckUp",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Killer Move",
+      "tag": "LevelUpReceipt.Receipt.KillerMove",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Style Skill Cooldown Reduction When Active Critical",
+      "tag": "LevelUpReceipt.Receipt.StyleSkillCooldownReductionWhenActiveCritical",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "In Remin HPRate Defense Buff",
+      "tag": "LevelUpReceipt.Receipt.InReminHPRateDefenseBuff",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Boss Wyvern",
+      "tag": "LevelUpReceipt.Receipt.BossWyvern",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Auto Skill Enhancement Head Equipment OT",
+      "tag": "LevelUpReceipt.Receipt.AutoSkillEnhancementHeadEquipmentOT",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Burn Resistance",
+      "tag": "LevelUpReceipt.Receipt.BurnResistance",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Zombie Style Serial Bites",
+      "tag": "LevelUpReceipt.Receipt.ZombieStyleSerialBites",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Granting Defence Level Up On Instant Skill Every Five Times",
+      "tag": "LevelUpReceipt.Receipt.GrantingDefenceLevelUpOnInstantSkillEveryFiveTimes",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Decrease Debuff Remain Time",
+      "tag": "LevelUpReceipt.Receipt.DecreaseDebuffRemainTime",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Bessie Burger",
+      "kind": "Zombie receipt / shop record",
+      "name": "Gutsy Zombie",
+      "tag": "LevelUpReceipt.Receipt.GutsyZombie",
+      "trigger": "Not an equipped OT skill",
+      "observed_count": 1,
+      "certainty": "Verified receipt tag; current combat activation not established"
+    },
+    {
+      "system": "Style / core progression",
+      "kind": "Style progress — NOT a skill ID",
+      "name": "Lizardman",
+      "tag": "Character.Enemy.Lizardman.Weak.WeakLizardman",
+      "trigger": "Total EXP: 6700",
+      "observed_count": 1,
+      "certainty": "Verified enemy/style progression; does not identify randomized Style skill"
+    },
+    {
+      "system": "Style / core progression",
+      "kind": "Style progress — NOT a skill ID",
+      "name": "Harpy",
+      "tag": "Character.Enemy.Harpy.Weak.WeakHarpy",
+      "trigger": "Total EXP: 2300",
+      "observed_count": 1,
+      "certainty": "Verified enemy/style progression; does not identify randomized Style skill"
+    },
+    {
+      "system": "Style / core progression",
+      "kind": "Style progress — NOT a skill ID",
+      "name": "Werewolf",
+      "tag": "Character.Enemy.Werewolf.Elite.EliteWerewolf",
+      "trigger": "Total EXP: 2625",
+      "observed_count": 1,
+      "certainty": "Verified enemy/style progression; does not identify randomized Style skill"
+    },
+    {
+      "system": "Style / core progression",
+      "kind": "Style progress — NOT a skill ID",
+      "name": "Cyclops",
+      "tag": "Character.Enemy.Cyclops.Weak.WeakBigfoot",
+      "trigger": "Total EXP: 2500",
+      "observed_count": 1,
+      "certainty": "Verified enemy/style progression; does not identify randomized Style skill"
+    },
+    {
+      "system": "Style / core progression",
+      "kind": "Style progress — NOT a skill ID",
+      "name": "Gaikotsu",
+      "tag": "Character.Enemy.Gaikotsu.Weak.WeakGaikotsu",
+      "trigger": "Total EXP: 14200",
+      "observed_count": 1,
+      "certainty": "Verified enemy/style progression; does not identify randomized Style skill"
+    },
+    {
+      "system": "Style / core progression",
+      "kind": "Style progress — NOT a skill ID",
+      "name": "Harpy",
+      "tag": "Character.Enemy.Harpy.Elite.EliteHarpy",
+      "trigger": "Total EXP: 4500",
+      "observed_count": 1,
+      "certainty": "Verified enemy/style progression; does not identify randomized Style skill"
+    },
+    {
+      "system": "Style / core progression",
+      "kind": "Style progress — NOT a skill ID",
+      "name": "Lizardman",
+      "tag": "Character.Enemy.Lizardman.Weak.WeakSalamander",
+      "trigger": "Total EXP: 500",
+      "observed_count": 1,
+      "certainty": "Verified enemy/style progression; does not identify randomized Style skill"
+    },
+    {
+      "system": "Style / core progression",
+      "kind": "Style progress — NOT a skill ID",
+      "name": "Lich",
+      "tag": "Character.Enemy.Lich.Elite.EliteLich",
+      "trigger": "Total EXP: 1550",
+      "observed_count": 1,
+      "certainty": "Verified enemy/style progression; does not identify randomized Style skill"
+    },
+    {
+      "system": "Style / core progression",
+      "kind": "Style progress — NOT a skill ID",
+      "name": "Willowisp",
+      "tag": "Character.Enemy.Willowisp.Weak.WeakWillowisp",
+      "trigger": "Total EXP: 5300",
+      "observed_count": 1,
+      "certainty": "Verified enemy/style progression; does not identify randomized Style skill"
+    },
+    {
+      "system": "Style / core progression",
+      "kind": "Style progress — NOT a skill ID",
+      "name": "Devil",
+      "tag": "Character.Enemy.Devil.Weak.WeakOgre",
+      "trigger": "Total EXP: 2400",
+      "observed_count": 1,
+      "certainty": "Verified enemy/style progression; does not identify randomized Style skill"
+    },
+    {
+      "system": "Style / core progression",
+      "kind": "Style progress — NOT a skill ID",
+      "name": "Cyclops",
+      "tag": "Character.Enemy.Cyclops.Elite.EliteCyclops",
+      "trigger": "Total EXP: 1500",
+      "observed_count": 1,
+      "certainty": "Verified enemy/style progression; does not identify randomized Style skill"
+    },
+    {
+      "system": "Style / core progression",
+      "kind": "Style progress — NOT a skill ID",
+      "name": "Willowisp",
+      "tag": "Character.Enemy.Willowisp.Elite.EliteWillowisp",
+      "trigger": "Total EXP: 2100",
+      "observed_count": 1,
+      "certainty": "Verified enemy/style progression; does not identify randomized Style skill"
+    }
+  ]
+}

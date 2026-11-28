@@ -1,0 +1,27 @@
+﻿equipment_id,display_label_from_save,slot,observed_rarities,observed_count,max_effect_slots,name_verified_in_game
+Player.Equipment.ArmLeft.Booster,Booster,Left arm,Legendary / Rare / Uncommon,9,4,No — uses internal ID translation
+Player.Equipment.ArmLeft.CircualSaw,CircualSaw,Left arm,Legendary / Rare / Uncommon,13,4,No — uses internal ID translation
+Player.Equipment.ArmLeft.MissileLauncher,MissileLauncher,Left arm,Legendary / Uncommon,9,4,No — uses internal ID translation
+Player.Equipment.ArmLeft.ReflectiveBeamBarrier,ReflectiveBeamBarrier,Left arm,Legendary / Rare / Uncommon,6,10,No — uses internal ID translation
+Player.Equipment.ArmLeft.Sword,Sword,Left arm,Legendary / Rare / Uncommon,16,4,No — uses internal ID translation
+Player.Equipment.ArmRight.Data02,Right arm gear Data02,Right arm,Common / Legendary,5,4,No — uses internal ID translation
+Player.Equipment.ArmRight.Data03,Right arm gear Data03,Right arm,Common / Legendary / Rare / Uncommon,12,4,No — uses internal ID translation
+Player.Equipment.ArmRight.Data10,Right arm gear Data10,Right arm,Common / Legendary / Uncommon,8,4,No — uses internal ID translation
+Player.Equipment.ArmRight.Data16,Right arm gear Data16,Right arm,Common / Legendary / Uncommon,11,9,No — uses internal ID translation
+Player.Equipment.ArmRight.Data19,Right arm gear Data19,Right arm,Common / Legendary / Rare,8,4,No — uses internal ID translation
+Player.Equipment.ArmRight.Data22,Right arm gear Data22,Right arm,Common / Legendary / Rare,6,4,No — uses internal ID translation
+Player.Equipment.Head.Data02,Head gear Data02,Head,Common / Legendary / Rare / Uncommon,11,4,No — uses internal ID translation
+Player.Equipment.Head.Data03,Head gear Data03,Head,Common / Legendary / Rare,10,4,No — uses internal ID translation
+Player.Equipment.Head.Data05,Head gear Data05,Head,Common / Legendary / Rare / Uncommon,8,4,No — uses internal ID translation
+Player.Equipment.Head.Data09,Head gear Data09,Head,Common / Legendary / Rare,9,4,No — uses internal ID translation
+Player.Equipment.Head.Data10,Head gear Data10,Head,Common / Legendary / Rare,7,9,No — uses internal ID translation
+Player.Equipment.Head.Data11,Head gear Data11,Head,Common / Legendary,5,4,No — uses internal ID translation
+Player.Equipment.Head.Data14,Head gear Data14,Head,Common / Legendary / Rare,7,4,No — uses internal ID translation
+Player.Equipment.Head.Data19,Head gear Data19,Head,Common / Legendary / Rare / Uncommon,6,4,No — uses internal ID translation
+Player.Equipment.Leg.Data01,Legs gear Data01,Legs,Common / Legendary / Rare / Uncommon,11,9,No — uses internal ID translation
+Player.Equipment.Leg.Data02,Legs gear Data02,Legs,Common / Legendary / Uncommon,12,4,No — uses internal ID translation
+Player.Equipment.Leg.Data03,Legs gear Data03,Legs,Common / Legendary,8,4,No — uses internal ID translation
+Player.Equipment.Leg.Data13,Amethyst O-0008,Legs,Common / Legendary / Rare / Uncommon,8,4,No — uses internal ID translation
+Player.Equipment.Leg.Data16,Legs gear Data16,Legs,Common / Legendary / Rare / Uncommon,9,4,No — uses internal ID translation
+Player.Equipment.Leg.Data19,Legs gear Data19,Legs,Common / Legendary,5,4,No — uses internal ID translation
+Player.Equipment.Leg.Data28,Legs gear Data28,Legs,Common / Legendary,9,4,No — uses internal ID translation

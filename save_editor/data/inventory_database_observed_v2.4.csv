@@ -1,0 +1,116 @@
+﻿path,tag,value,group,category
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[0].value,Inventory.Bear.A01,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[1].value,Inventory.Bear.E01,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[2].value,Inventory.Bear.E02,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[3].value,Inventory.Bear.E03,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[4].value,Inventory.Bear.E04,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[5].value,Inventory.Bear.E05,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[6].value,Inventory.Sound.Data12,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[7].value,Inventory.Sound.Data01,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[8].value,Inventory.Sound.Data02,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[9].value,Inventory.Sound.Data17,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[10].value,Inventory.Sound.Data18,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[11].value,Inventory.Sound.Data19,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[12].value,Inventory.Sound.Data15,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[13].value,Inventory.Sound.Data20,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[14].value,Inventory.Sound.Data21,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[15].value,Inventory.Sound.Data22,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[16].value,Inventory.Sound.Data24,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[17].value,Inventory.Sound.Data25,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[18].value,Inventory.Sound.Data26,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[19].value,Inventory.pinbadge.Zombie,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[20].value,Inventory.tinbadge.Zombieskill.1,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[21].value,Inventory.EquipmentModel.LeftBooster.booster,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[22].value,Inventory.EquipmentModel.LeftSword.sword,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[23].value,Inventory.EquipmentModel.LeftMissile.missile,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[24].value,Inventory.EquipmentModel.LeftBarrier.barrier,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[25].value,Inventory.Sound.Data16,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[26].value,Inventory.PresentDuplicate.pom.chalice,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[27].value,Inventory.EquipmentModel.Foot.a10,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[28].value,Inventory.EquipmentModel.Foot.a6,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[29].value,Inventory.EquipmentModel.Foot.a3,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[30].value,Inventory.EquipmentModel.Foot.a5,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[31].value,Inventory.EquipmentModel.Foot.a2,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[32].value,Inventory.EquipmentModel.Foot.a1,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[33].value,Inventory.EquipmentModel.Foot.a7,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[34].value,Inventory.Figurine.Weak.Lizardman,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[35].value,Inventory.instantskilltinbadge.Lizardman,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[36].value,Inventory.PresentDuplicate.rom.horn,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[37].value,Inventory.EquipmentModel.Head.a5,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[38].value,Inventory.EquipmentModel.Head.b5,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[39].value,Inventory.EquipmentModel.Head.a3,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[40].value,Inventory.instantskilltinbadge.gaikotsu,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[41].value,Inventory.Food.Coriander_03,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[42].value,Inventory.Utensi.ButterKnife_01,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[43].value,Inventory.EquipmentModel.LeftSaw.saw,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[44].value,Inventory.EquipmentModel.Right.a3,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[45].value,Inventory.EquipmentModel.Right.a2,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[46].value,Inventory.EquipmentModel.Right.a5,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[47].value,Inventory.Figurine.Boss.Balrog,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[48].value,Inventory.Utensi.PaletteKnife_02,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[49].value,Inventory.EquipmentModel.Right.a7,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[50].value,Inventory.EquipmentModel.Head.b7,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[51].value,Inventory.EquipmentModel.Head.a6,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[52].value,Inventory.EquipmentModel.Right.a8,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[53].value,Inventory.EquipmentModel.Head.a2,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[54].value,Inventory.Sticker.Weak.harpy.10,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[55].value,Inventory.Utensi.Blender_03,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[56].value,Inventory.EquipmentModel.Right.a9,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[57].value,Inventory.Bear.G02,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[58].value,Inventory.instantskilltinbadge.wisp,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[59].value,Inventory.PresentDuplicate.mall.smartwatch,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[60].value,Inventory.PresentDuplicate.mall.ring,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[61].value,Inventory.PresentDuplicate.mall.bracelet,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[62].value,Inventory.PresentDuplicate.mall.necklace,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[63].value,Inventory.PresentDuplicate.pom.mask,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[64].value,Inventory.PresentDuplicate.rom.prayer,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[65].value,Inventory.PresentDuplicate.mall.earring,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[66].value,Inventory.tinbadge.harpy.1,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[67].value,Inventory.Figurine.Weak.gaikotsu,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[68].value,Inventory.EquipmentModel.Head.c3,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[69].value,Inventory.pinbadge.werewolf,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[70].value,Inventory.instantskilltinbadge.harpy,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[71].value,Inventory.Figurine.Boss.Wyvern,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[72].value,Inventory.Utensi.Siphon_04,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[73].value,Inventory.PresentDuplicate.mall.dryer,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[74].value,Inventory.tinbadge.werewolf.1,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[75].value,Inventory.pinbadge.harpy,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[76].value,Inventory.instantskilltinbadge.bigfoot,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[77].value,Inventory.EquipmentModel.Head.b2,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[78].value,Inventory.tinbadge.werewolf.2,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[79].value,Inventory.tinbadge.werewolf.3,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[80].value,Inventory.tinbadge.harpy.2,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[81].value,Inventory.tinbadge.harpy.4,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[82].value,Inventory.Sticker.Weak.Lizardman.1,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[83].value,Inventory.Figurine.Weak.bigfoot,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[84].value,Inventory.Figurine.Weak.salamander,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[85].value,Inventory.Sticker.Weak.wisp.10,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[86].value,Inventory.Figurine.Weak.ogre,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[87].value,Inventory.instantskilltinbadge.ogre,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[88].value,Inventory.Figurine.Elite.werewolf,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[89].value,Inventory.Figurine.Elite.harpy,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[90].value,Inventory.Food.Bay leaf_03,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[91].value,Inventory.Utensi.Slicer_02,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[92].value,Inventory.PresentDuplicate.pom.sculpture,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[93].value,Inventory.PresentDuplicate.mall.teacup,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[94].value,Inventory.PresentDuplicate.mall.sneakers,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[95].value,Inventory.PresentDuplicate.mall.sunglasses,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[0].value.ItemCount[96].value,Inventory.PresentDuplicate.mall.highheels,1,Event,Collectibles / unlock items
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[0].value,Inventory.Money.Energy,6388,Money,Materials / currency
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[1].value,Inventory.Money.Organs.Weak.Lizardman.1,122,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[2].value,Inventory.Money.Organs.Weak.Harpy.1,44,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[3].value,Inventory.Money.Organs.Elite.Werewolf,59,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[4].value,Inventory.Money.Organs.Elite.Harpy,53,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[5].value,Inventory.Money.Organs.Weak.Gaikotsu.1,72,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[6].value,Inventory.Money.Scrap,1535,Money,Materials / currency
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[7].value,Inventory.Money.Organs.Weak.Gaikotsu.3,4,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[8].value,Inventory.Money.Organs.Boss.Balrog,9,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[9].value,Inventory.Money.Organs.Weak.Lizardman.2,62,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[10].value,Inventory.Money.Organs.Weak.Bigfoot.1,16,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[11].value,Inventory.Money.Organs.Elite.Lich,18,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[12].value,Inventory.Money.Organs.Weak.Ogre.1,51,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[13].value,Inventory.Money.Organs.Boss.Wyvern,8,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[14].value,Inventory.Money.Organs.Weak.Salamander.1,32,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[15].value,Inventory.Money.Organs.Weak.Willowisp.1,44,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[16].value,Inventory.Money.Organs.Elite.Cyclops,18,Money,Organs
+Data.GameProgress.PlayerInventory.ConsumableItems[1].value.ItemCount[17].value,Inventory.Money.Organs.Elite.Willowisp,26,Money,Organs

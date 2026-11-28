@@ -1,0 +1,94 @@
+﻿system,kind,name,tag,trigger,observed_count,certainty
+OT Body Hack,Active,Circular saw,Equipment.Effect.00_Active.0009_CircualSaw,Action / no saved trigger,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Active,Homing missile,Equipment.Effect.00_Active.0004_HomingMissile,Action / no saved trigger,3,Verified exact identifier in save / function inferred from name
+OT Body Hack,Active,Quick sideways move,Equipment.Effect.00_Active.0002_InstantLateralMove,Action / no saved trigger,3,Verified exact identifier in save / function inferred from name
+OT Body Hack,Active,Reflective beam barrier,Equipment.Effect.00_Active.0011_ReflectiveBeamBarrier,Action / no saved trigger,2,Verified exact identifier in save / function inferred from name
+OT Body Hack,Active,Sword attack,Equipment.Effect.00_Active.0001_SwordAction,Action / no saved trigger,4,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Makibishi trap,Equipment.Effect.02_Automatic.0203_Makibishi,When you receive a status effect,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Makibishi trap,Equipment.Effect.02_Automatic.0203_Makibishi,When enemy receives a status effect,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Tracking option,Equipment.Effect.02_Automatic.0210_TrackOption,When you receive a status effect,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Tracking option,Equipment.Effect.02_Automatic.0210_TrackOption,When player goes down,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Attack boost,Equipment.Effect.08_General.0810_AttackUp_always,At full HP,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Attack boost,Equipment.Effect.08_General.0810_AttackUp_always,When Bite is unavailable,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Attack boost,Equipment.Effect.08_General.0810_AttackUp_always,When health is low,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Attack boost,Equipment.Effect.08_General.0810_AttackUp_always,During nighttime stage,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Critical-hit chance,Equipment.Effect.08_General.0802_CriticalRateUp,While using an OT active skill,15,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Critical-hit chance,Equipment.Effect.08_General.0802_CriticalRateUp,During an Instant Skill attack,9,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Critical-hit chance increase,Equipment.Effect.08_General.0811_CriticalRateUp_always,When Bite is unavailable,2,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Critical-hit chance increase,Equipment.Effect.08_General.0811_CriticalRateUp_always,During annihilation mission,2,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Critical-hit chance increase,Equipment.Effect.08_General.0811_CriticalRateUp_always,During daytime stage,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Passive,Critical-hit damage,Equipment.Effect.08_General.1081_CriticalAddDmgBuff_Z,While equipped,23,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Conditional HP recovery,Equipment.Effect.08_General.1076_HpRecoveryRate_C3,When you level up,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Conditional HP recovery,Equipment.Effect.08_General.1076_HpRecoveryRate_C3,When obtaining an Instant Skill,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,HP recovery on trigger,Equipment.Effect.08_General.0804_HpRecoveryRate,After defeating an enemy,2,Verified exact identifier in save / function inferred from name
+OT Body Hack,Passive,Item drop rate,Equipment.Effect.08_General.1083_DropRateAdditive_Z,While equipped,77,Verified exact identifier in save / function inferred from name
+OT Body Hack,Passive,Bite-gauge recovery,Equipment.Effect.08_General.1080_BiteGaugeHeal_Z,While equipped,17,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Conditional Bite-gauge recovery,Equipment.Effect.08_General.1079_BiteGaugeHeal_C3,After a successful Crazy Dash counter,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Conditional Bite-gauge recovery,Equipment.Effect.08_General.1079_BiteGaugeHeal_C3,When obtaining an Instant Skill,1,Verified exact identifier in save / function inferred from name
+OT Body Hack,Automatic / conditional,Crazy Dash protection,Equipment.Effect.08_General.0808_CrazyDashDamageReduction,During Crazy Dash,3,Verified exact identifier in save / function inferred from name
+OT Body Hack,Passive,Damage reduction,Equipment.Effect.08_General.1085_DamageCutBuffPL_Z,While equipped,11,Verified exact identifier in save / function inferred from name
+OT Body Hack,Passive,Maximum health,Equipment.Effect.08_General.1084_MaxHPUpBuff_Z,While equipped,22,Verified exact identifier in save / function inferred from name
+Bessie Burger,Zombie receipt / shop record,Zombie Style Skill Level Enhancement,LevelUpReceipt.Receipt.ZombieStyleSkillLevelEnhancement,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Critical Up,LevelUpReceipt.Receipt.CriticalUp,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Attack Up Style Skill,LevelUpReceipt.Receipt.AttackUpStyleSkill,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,All Effect Resistance,LevelUpReceipt.Receipt.AllEffectResistance,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Attack Up Equipment OT,LevelUpReceipt.Receipt.AttackUpEquipmentOT,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Attack Up Normal,LevelUpReceipt.Receipt.AttackUpNormal,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Accumulater Up Status Effect,LevelUpReceipt.Receipt.AccumulaterUpStatusEffect,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Recovery Speed Up Style Skill,LevelUpReceipt.Receipt.RecoverySpeedUpStyleSkill,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Recovery Speed Up Equipment OTActive Skill,LevelUpReceipt.Receipt.RecoverySpeedUpEquipmentOTActiveSkill,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Accumulater Up Bite Gauge,LevelUpReceipt.Receipt.AccumulaterUpBiteGauge,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Recovery Up Hp,LevelUpReceipt.Receipt.RecoveryUpHp,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Activation Damage Relief Crazy Dash,LevelUpReceipt.Receipt.ActivationDamageReliefCrazyDash,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,In Boss Enemy Attack Buff,LevelUpReceipt.Receipt.InBossEnemyAttackBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Fall Penalty Damage Cut,LevelUpReceipt.Receipt.FallPenaltyDamageCut,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Knock Back Value Up,LevelUpReceipt.Receipt.KnockBackValueUp,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Wall Damage Up,LevelUpReceipt.Receipt.WallDamageUp,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Decrease White Damage Decrease Speed,LevelUpReceipt.Receipt.DecreaseWhiteDamageDecreaseSpeed,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Attack Up,LevelUpReceipt.Receipt.AttackUp,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,In Elite Enemy Attack Buff,LevelUpReceipt.Receipt.InEliteEnemyAttackBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,In Weak Enemy Attack Buff,LevelUpReceipt.Receipt.InWeakEnemyAttackBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Defense Buff,LevelUpReceipt.Receipt.DefenseBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,In Boss Enemy Defense Buff,LevelUpReceipt.Receipt.InBossEnemyDefenseBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,In Elite Enemy Defense Buff,LevelUpReceipt.Receipt.InEliteEnemyDefenseBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,In Weak Enemy Defense Buff,LevelUpReceipt.Receipt.InWeakEnemyDefenseBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,In Normal Attack Critical Buff,LevelUpReceipt.Receipt.InNormalAttackCriticalBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,In Style Skill Critical Buff,LevelUpReceipt.Receipt.InStyleSkillCriticalBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,In OTActive Skill Attack Critical Buff,LevelUpReceipt.Receipt.InOTActiveSkillAttackCriticalBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,In Player Air Attack Buff,LevelUpReceipt.Receipt.InPlayerAirAttackBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,In Player Air Defense Buff,LevelUpReceipt.Receipt.InPlayerAirDefenseBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,In Player Air Critical Buff,LevelUpReceipt.Receipt.InPlayerAirCriticalBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,On Attack Bite Gauge Rate Buff,LevelUpReceipt.Receipt.OnAttackBiteGaugeRateBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,On Crazy Dash Bite Gauge Rate Buff,LevelUpReceipt.Receipt.OnCrazyDashBiteGaugeRateBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Increase Buff Remain Time,LevelUpReceipt.Receipt.IncreaseBuffRemainTime,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Killjoy,LevelUpReceipt.Receipt.Killjoy,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Boss Balrog,LevelUpReceipt.Receipt.BossBalrog,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Max HPUp Buff,LevelUpReceipt.Receipt.MaxHPUpBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,OTEnergy Value Additive,LevelUpReceipt.Receipt.OTEnergyValueAdditive,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Active Skill Enhancement Left Arm Equipment OT,LevelUpReceipt.Receipt.ActiveSkillEnhancementLeftArmEquipmentOT,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Granting Attack And Defence Level Up When Hit Point Less,LevelUpReceipt.Receipt.GrantingAttackAndDefenceLevelUpWhenHitPointLess,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Zombie Style Zombie Shout,LevelUpReceipt.Receipt.ZombieStyleZombieShout,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Auto Skill Enhancement Leg Equipment OT,LevelUpReceipt.Receipt.AutoSkillEnhancementLegEquipmentOT,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Level Card Luck Up,LevelUpReceipt.Receipt.LevelCardLuckUp,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Killer Move,LevelUpReceipt.Receipt.KillerMove,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Style Skill Cooldown Reduction When Active Critical,LevelUpReceipt.Receipt.StyleSkillCooldownReductionWhenActiveCritical,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,In Remin HPRate Defense Buff,LevelUpReceipt.Receipt.InReminHPRateDefenseBuff,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Boss Wyvern,LevelUpReceipt.Receipt.BossWyvern,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Auto Skill Enhancement Head Equipment OT,LevelUpReceipt.Receipt.AutoSkillEnhancementHeadEquipmentOT,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Burn Resistance,LevelUpReceipt.Receipt.BurnResistance,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Zombie Style Serial Bites,LevelUpReceipt.Receipt.ZombieStyleSerialBites,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Granting Defence Level Up On Instant Skill Every Five Times,LevelUpReceipt.Receipt.GrantingDefenceLevelUpOnInstantSkillEveryFiveTimes,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Decrease Debuff Remain Time,LevelUpReceipt.Receipt.DecreaseDebuffRemainTime,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Bessie Burger,Zombie receipt / shop record,Gutsy Zombie,LevelUpReceipt.Receipt.GutsyZombie,Not an equipped OT skill,1,Verified receipt tag; current combat activation not established
+Style / core progression,Style progress — NOT a skill ID,Lizardman,Character.Enemy.Lizardman.Weak.WeakLizardman,Total EXP: 6700,1,Verified enemy/style progression; does not identify randomized Style skill
+Style / core progression,Style progress — NOT a skill ID,Harpy,Character.Enemy.Harpy.Weak.WeakHarpy,Total EXP: 2300,1,Verified enemy/style progression; does not identify randomized Style skill
+Style / core progression,Style progress — NOT a skill ID,Werewolf,Character.Enemy.Werewolf.Elite.EliteWerewolf,Total EXP: 2625,1,Verified enemy/style progression; does not identify randomized Style skill
+Style / core progression,Style progress — NOT a skill ID,Cyclops,Character.Enemy.Cyclops.Weak.WeakBigfoot,Total EXP: 2500,1,Verified enemy/style progression; does not identify randomized Style skill
+Style / core progression,Style progress — NOT a skill ID,Gaikotsu,Character.Enemy.Gaikotsu.Weak.WeakGaikotsu,Total EXP: 14200,1,Verified enemy/style progression; does not identify randomized Style skill
+Style / core progression,Style progress — NOT a skill ID,Harpy,Character.Enemy.Harpy.Elite.EliteHarpy,Total EXP: 4500,1,Verified enemy/style progression; does not identify randomized Style skill
+Style / core progression,Style progress — NOT a skill ID,Lizardman,Character.Enemy.Lizardman.Weak.WeakSalamander,Total EXP: 500,1,Verified enemy/style progression; does not identify randomized Style skill
+Style / core progression,Style progress — NOT a skill ID,Lich,Character.Enemy.Lich.Elite.EliteLich,Total EXP: 1550,1,Verified enemy/style progression; does not identify randomized Style skill
+Style / core progression,Style progress — NOT a skill ID,Willowisp,Character.Enemy.Willowisp.Weak.WeakWillowisp,Total EXP: 5300,1,Verified enemy/style progression; does not identify randomized Style skill
+Style / core progression,Style progress — NOT a skill ID,Devil,Character.Enemy.Devil.Weak.WeakOgre,Total EXP: 2400,1,Verified enemy/style progression; does not identify randomized Style skill
+Style / core progression,Style progress — NOT a skill ID,Cyclops,Character.Enemy.Cyclops.Elite.EliteCyclops,Total EXP: 1500,1,Verified enemy/style progression; does not identify randomized Style skill
+Style / core progression,Style progress — NOT a skill ID,Willowisp,Character.Enemy.Willowisp.Elite.EliteWillowisp,Total EXP: 2100,1,Verified enemy/style progression; does not identify randomized Style skill

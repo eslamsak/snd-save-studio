@@ -1,0 +1,133 @@
+﻿index,tag,name,slot,rarity,power,equipped,effect_count
+0,Player.Equipment.ArmLeft.MissileLauncher,MissileLauncher,Left arm,Uncommon,20,False,3
+1,Player.Equipment.Leg.Data13,Amethyst O-0008,Legs,Common,30,False,3
+2,Player.Equipment.Leg.Data28,Legs gear Data28,Legs,Common,22,False,1
+3,Player.Equipment.Head.Data03,Head gear Data03,Head,Common,20,False,3
+4,Player.Equipment.Leg.Data03,Legs gear Data03,Legs,Common,26,False,1
+5,Player.Equipment.Leg.Data28,Legs gear Data28,Legs,Common,43,False,1
+6,Player.Equipment.Head.Data10,Head gear Data10,Head,Rare,60,True,3
+7,Player.Equipment.Leg.Data16,Legs gear Data16,Legs,Common,35,False,1
+8,Player.Equipment.Leg.Data01,Legs gear Data01,Legs,Common,23,False,1
+9,Player.Equipment.Head.Data11,Head gear Data11,Head,Common,16,False,1
+10,Player.Equipment.ArmLeft.Sword,Sword,Left arm,Rare,64,False,3
+11,Player.Equipment.Head.Data03,Head gear Data03,Head,Common,28,False,1
+12,Player.Equipment.Leg.Data19,Legs gear Data19,Legs,Common,20,False,1
+13,Player.Equipment.Leg.Data16,Legs gear Data16,Legs,Common,30,False,1
+14,Player.Equipment.Leg.Data16,Legs gear Data16,Legs,Rare,76,False,3
+15,Player.Equipment.ArmLeft.ReflectiveBeamBarrier,ReflectiveBeamBarrier,Left arm,Uncommon,20,False,3
+16,Player.Equipment.ArmRight.Data02,Right arm gear Data02,Right arm,Common,30,False,1
+17,Player.Equipment.ArmRight.Data10,Right arm gear Data10,Right arm,Common,40,False,3
+18,Player.Equipment.Head.Data03,Head gear Data03,Head,Common,20,False,1
+19,Player.Equipment.Leg.Data13,Amethyst O-0008,Legs,Common,36,False,1
+20,Player.Equipment.Leg.Data02,Legs gear Data02,Legs,Common,36,False,1
+21,Player.Equipment.Leg.Data01,Legs gear Data01,Legs,Uncommon,53,False,3
+22,Player.Equipment.Leg.Data01,Legs gear Data01,Legs,Rare,79,True,3
+23,Player.Equipment.Leg.Data13,Amethyst O-0008,Legs,Common,33,False,1
+24,Player.Equipment.ArmRight.Data03,Right arm gear Data03,Right arm,Uncommon,68,False,3
+25,Player.Equipment.ArmLeft.Sword,Sword,Left arm,Uncommon,20,False,3
+26,Player.Equipment.ArmLeft.CircualSaw,CircualSaw,Left arm,Rare,70,False,3
+27,Player.Equipment.ArmRight.Data19,Right arm gear Data19,Right arm,Common,37,False,1
+28,Player.Equipment.Leg.Data28,Legs gear Data28,Legs,Common,27,False,1
+29,Player.Equipment.Leg.Data16,Legs gear Data16,Legs,Common,30,False,1
+30,Player.Equipment.Leg.Data13,Amethyst O-0008,Legs,Uncommon,40,False,3
+31,Player.Equipment.Leg.Data01,Legs gear Data01,Legs,Common,30,False,1
+32,Player.Equipment.ArmRight.Data16,Right arm gear Data16,Right arm,Uncommon,68,True,3
+33,Player.Equipment.Head.Data19,Head gear Data19,Head,Uncommon,46,False,3
+34,Player.Equipment.Head.Data14,Head gear Data14,Head,Common,40,False,1
+35,Player.Equipment.ArmLeft.CircualSaw,CircualSaw,Left arm,Uncommon,20,False,3
+36,Player.Equipment.Head.Data19,Head gear Data19,Head,Common,23,False,1
+37,Player.Equipment.Head.Data02,Head gear Data02,Head,Common,27,False,1
+38,Player.Equipment.ArmLeft.ReflectiveBeamBarrier,ReflectiveBeamBarrier,Left arm,Rare,31,True,3
+39,Player.Equipment.ArmLeft.Sword,Sword,Left arm,Rare,37,False,3
+40,Player.Equipment.Leg.Data16,Legs gear Data16,Legs,Uncommon,65,False,3
+41,Player.Equipment.ArmRight.Data02,Right arm gear Data02,Right arm,Common,36,False,1
+42,Player.Equipment.Leg.Data01,Legs gear Data01,Legs,Common,33,False,1
+43,Player.Equipment.ArmRight.Data19,Right arm gear Data19,Right arm,Common,33,False,1
+44,Player.Equipment.ArmRight.Data22,Right arm gear Data22,Right arm,Common,40,False,1
+45,Player.Equipment.Leg.Data01,Legs gear Data01,Legs,Common,13,False,1
+46,Player.Equipment.ArmRight.Data03,Right arm gear Data03,Right arm,Common,23,False,1
+47,Player.Equipment.Head.Data11,Head gear Data11,Head,Common,13,False,1
+48,Player.Equipment.ArmRight.Data03,Right arm gear Data03,Right arm,Uncommon,36,False,2
+49,Player.Equipment.Leg.Data02,Legs gear Data02,Legs,Common,25,False,1
+50,Player.Equipment.Head.Data19,Head gear Data19,Head,Uncommon,64,False,2
+51,Player.Equipment.ArmRight.Data16,Right arm gear Data16,Right arm,Common,42,False,1
+52,Player.Equipment.ArmLeft.MissileLauncher,MissileLauncher,Left arm,Uncommon,20,False,1
+53,Player.Equipment.Head.Data02,Head gear Data02,Head,Common,40,False,1
+54,Player.Equipment.ArmRight.Data10,Right arm gear Data10,Right arm,Uncommon,39,False,2
+55,Player.Equipment.ArmLeft.Sword,Sword,Left arm,Uncommon,20,False,1
+56,Player.Equipment.Leg.Data19,Legs gear Data19,Legs,Common,30,False,1
+57,Player.Equipment.Leg.Data28,Legs gear Data28,Legs,Common,36,False,1
+58,Player.Equipment.Leg.Data01,Legs gear Data01,Legs,Common,40,False,1
+59,Player.Equipment.Leg.Data28,Legs gear Data28,Legs,Common,43,False,1
+60,Player.Equipment.ArmRight.Data16,Right arm gear Data16,Right arm,Common,23,False,1
+61,Player.Equipment.Leg.Data03,Legs gear Data03,Legs,Common,43,False,1
+62,Player.Equipment.ArmRight.Data22,Right arm gear Data22,Right arm,Rare,66,False,3
+63,Player.Equipment.ArmLeft.MissileLauncher,MissileLauncher,Left arm,Uncommon,20,False,1
+64,Player.Equipment.Head.Data02,Head gear Data02,Head,Uncommon,73,False,2
+65,Player.Equipment.ArmRight.Data03,Right arm gear Data03,Right arm,Common,30,False,1
+66,Player.Equipment.Head.Data09,Head gear Data09,Head,Common,26,False,1
+67,Player.Equipment.ArmLeft.Booster,Booster,Left arm,Rare,37,False,2
+68,Player.Equipment.Head.Data02,Head gear Data02,Head,Rare,77,False,3
+69,Player.Equipment.Head.Data03,Head gear Data03,Head,Rare,66,False,2
+70,Player.Equipment.ArmRight.Data22,Right arm gear Data22,Right arm,Common,30,False,1
+71,Player.Equipment.Head.Data02,Head gear Data02,Head,Common,13,False,1
+72,Player.Equipment.Head.Data19,Head gear Data19,Head,Rare,89,False,3
+73,Player.Equipment.Head.Data05,Head gear Data05,Head,Rare,86,False,2
+74,Player.Equipment.ArmRight.Data03,Right arm gear Data03,Right arm,Common,22,False,1
+75,Player.Equipment.Leg.Data19,Legs gear Data19,Legs,Common,26,False,1
+76,Player.Equipment.ArmRight.Data19,Right arm gear Data19,Right arm,Rare,99,False,3
+77,Player.Equipment.Head.Data02,Head gear Data02,Head,Common,33,False,1
+78,Player.Equipment.ArmRight.Data03,Right arm gear Data03,Right arm,Rare,46,False,2
+79,Player.Equipment.Head.Data05,Head gear Data05,Head,Common,40,False,1
+80,Player.Equipment.ArmLeft.Booster,Booster,Left arm,Uncommon,20,False,1
+81,Player.Equipment.Head.Data14,Head gear Data14,Head,Rare,83,False,3
+82,Player.Equipment.ArmRight.Data03,Right arm gear Data03,Right arm,Uncommon,47,False,2
+83,Player.Equipment.Head.Data10,Head gear Data10,Head,Common,40,False,1
+84,Player.Equipment.ArmRight.Data16,Right arm gear Data16,Right arm,Common,26,False,1
+85,Player.Equipment.Leg.Data16,Legs gear Data16,Legs,Common,33,False,1
+86,Player.Equipment.Leg.Data02,Legs gear Data02,Legs,Uncommon,62,False,2
+87,Player.Equipment.Leg.Data16,Legs gear Data16,Legs,Common,30,False,1
+88,Player.Equipment.ArmLeft.Sword,Sword,Left arm,Rare,80,False,2
+89,Player.Equipment.ArmLeft.MissileLauncher,MissileLauncher,Left arm,Uncommon,20,False,1
+90,Player.Equipment.ArmRight.Data03,Right arm gear Data03,Right arm,Common,10,False,1
+91,Player.Equipment.Leg.Data28,Legs gear Data28,Legs,Common,6,False,1
+92,Player.Equipment.ArmRight.Data03,Right arm gear Data03,Right arm,Common,35,False,1
+93,Player.Equipment.Head.Data09,Head gear Data09,Head,Common,20,False,1
+94,Player.Equipment.Head.Data02,Head gear Data02,Head,Common,36,False,1
+95,Player.Equipment.Leg.Data03,Legs gear Data03,Legs,Common,31,False,1
+96,Player.Equipment.ArmLeft.ReflectiveBeamBarrier,ReflectiveBeamBarrier,Left arm,Uncommon,20,False,1
+97,Player.Equipment.ArmRight.Data19,Right arm gear Data19,Right arm,Rare,78,False,3
+98,Player.Equipment.Head.Data05,Head gear Data05,Head,Common,23,False,1
+99,Player.Equipment.Head.Data09,Head gear Data09,Head,Common,36,False,1
+100,Player.Equipment.ArmLeft.Sword,Sword,Left arm,Uncommon,20,False,1
+101,Player.Equipment.Leg.Data01,Legs gear Data01,Legs,Uncommon,66,False,2
+102,Player.Equipment.Head.Data05,Head gear Data05,Head,Common,42,False,1
+103,Player.Equipment.Head.Data09,Head gear Data09,Head,Common,40,False,1
+104,Player.Equipment.Leg.Data03,Legs gear Data03,Legs,Common,22,False,1
+105,Player.Equipment.Head.Data14,Head gear Data14,Head,Common,20,False,1
+106,Player.Equipment.Leg.Data13,Amethyst O-0008,Legs,Rare,86,False,2
+107,Player.Equipment.ArmRight.Data16,Right arm gear Data16,Right arm,Common,33,False,1
+108,Player.Equipment.ArmRight.Data19,Right arm gear Data19,Right arm,Common,30,False,1
+109,Player.Equipment.Leg.Data02,Legs gear Data02,Legs,Common,30,False,1
+110,Player.Equipment.ArmLeft.CircualSaw,CircualSaw,Left arm,Uncommon,20,False,1
+111,Player.Equipment.Leg.Data13,Amethyst O-0008,Legs,Rare,24,False,3
+112,Player.Equipment.ArmRight.Data16,Right arm gear Data16,Right arm,Common,16,False,1
+113,Player.Equipment.Leg.Data01,Legs gear Data01,Legs,Rare,115,False,3
+114,Player.Equipment.Head.Data09,Head gear Data09,Head,Common,43,False,1
+115,Player.Equipment.Head.Data02,Head gear Data02,Head,Uncommon,54,False,2
+116,Player.Equipment.Leg.Data02,Legs gear Data02,Legs,Common,23,False,1
+117,Player.Equipment.Leg.Data13,Amethyst O-0008,Legs,Uncommon,44,False,2
+118,Player.Equipment.Leg.Data28,Legs gear Data28,Legs,Common,40,False,1
+119,Player.Equipment.ArmLeft.Booster,Booster,Left arm,Uncommon,20,False,1
+120,Player.Equipment.ArmRight.Data03,Right arm gear Data03,Right arm,Rare,78,False,3
+121,Player.Equipment.Head.Data10,Head gear Data10,Head,Common,33,False,1
+122,Player.Equipment.Head.Data03,Head gear Data03,Head,Common,30,False,1
+123,Player.Equipment.ArmRight.Data16,Right arm gear Data16,Right arm,Common,23,False,1
+124,Player.Equipment.Head.Data09,Head gear Data09,Head,Rare,83,False,3
+125,Player.Equipment.Leg.Data19,Legs gear Data19,Legs,Common,26,False,1
+126,Player.Equipment.ArmLeft.Sword,Sword,Left arm,Uncommon,20,False,1
+127,Player.Equipment.Leg.Data03,Legs gear Data03,Legs,Common,40,False,1
+128,Player.Equipment.Head.Data05,Head gear Data05,Head,Uncommon,66,False,2
+129,Player.Equipment.ArmRight.Data19,Right arm gear Data19,Right arm,Common,35,False,1
+130,Player.Equipment.Leg.Data28,Legs gear Data28,Legs,Common,33,False,1
+131,Player.Equipment.ArmLeft.ReflectiveBeamBarrier,ReflectiveBeamBarrier,Left arm,Rare,26,False,2

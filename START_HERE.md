@@ -1,20 +1,22 @@
-# Start here — SND Save Studio v3.4
+# SND Save Studio v3.4 — source-only package
 
-**Status: private development review. Do not publish this repository yet.**
+**What is included:** Python GUI and parser sources; original decorative sprites; tests and documentation; editable references.
 
-## Run from source (Windows)
-1. Install Python 3 (with tkinter).
-2. Open a terminal in the folder containing `requirements.txt`.
-3. Install dependencies:
-   ```powershell
-   py -3 -m pip install -r requirements.txt
-   ```
-4. Start the program:
-   ```powershell
-   py -3 -m save_editor
-   ```
-5. Use a copy of your game save. Prefer **Export Verified Copy**, not direct overwrite.
+**What is not included:** Windows launcher scripts, prebuilt executables, game save files, user backups, nested ZIPs, or game sprite extractions.
 
-**Important:** The source has not yet been uploaded in full. You need the `save_editor/`, `assets/`, `docs/`, `tests/` and `tools/` folders from the prepared private-review ZIP before these commands work.
+## Run using Python 3
 
-No UE4SS or Cheat Engine is required. This repository does not include game saves or a verified 100%-complete save.
+```powershell
+py -3 -m pip install -r requirements.txt
+py -3 -m save_editor
+```
+
+Optional isolated install: `py -3 -m venv .venv` and then `.venv\Scripts\python.exe -m pip install -r requirements.txt`. Run with `.venv\Scripts\python.exe -m save_editor`.
+
+The full Windows **Build Kit** package provides guided `SETUP_WINDOWS.cmd` and portable/one-file EXE builds.
+
+Opening and editing is not the same as writing: use Review & Save → **Export Verified Copy** to create a separate validated file.
+
+## Reviewer note
+
+The program uses `cryptography` for AES and checks local processes with Windows `tasklist` before modifying an installed save. No deliberate network/telemetry functions are in the GUI source. Source contains a game-derived key used to parse files; verify redistribution rights before publication. This package has **not** been independently antivirus scanned or tested against the live Windows game.

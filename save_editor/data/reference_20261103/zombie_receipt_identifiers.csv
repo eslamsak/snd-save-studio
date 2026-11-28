@@ -1,0 +1,85 @@
+﻿skill_label_inferred,record_class,observed_tier,receipt_id
+Zombie Style Skill Level Enhancement,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.ZombieStyleSkillLevelEnhancement
+Critical Up,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.CriticalUp
+Attack Up Style Skill,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.AttackUpStyleSkill
+All Effect Resistance,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.AllEffectResistance
+Attack Up Equipment OT,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.AttackUpEquipmentOT
+Attack Up Normal,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.AttackUpNormal
+Accumulater Up Status Effect,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.AccumulaterUpStatusEffect
+Recovery Speed Up Style Skill,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.RecoverySpeedUpStyleSkill
+Recovery Speed Up Equipment OTActive Skill,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.RecoverySpeedUpEquipmentOTActiveSkill
+Accumulater Up Bite Gauge,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.AccumulaterUpBiteGauge
+Recovery Up Hp,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.RecoveryUpHp
+Activation Damage Relief Crazy Dash,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.ActivationDamageReliefCrazyDash
+In Boss Enemy Attack Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.InBossEnemyAttackBuff
+Fall Penalty Damage Cut,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.FallPenaltyDamageCut
+Knock Back Value Up,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.KnockBackValueUp
+Wall Damage Up,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.WallDamageUp
+Decrease White Damage Decrease Speed,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.DecreaseWhiteDamageDecreaseSpeed
+Attack Up,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.AttackUp
+In Elite Enemy Attack Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.InEliteEnemyAttackBuff
+In Weak Enemy Attack Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.InWeakEnemyAttackBuff
+Defense Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.DefenseBuff
+In Boss Enemy Defense Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.InBossEnemyDefenseBuff
+In Elite Enemy Defense Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.InEliteEnemyDefenseBuff
+In Weak Enemy Defense Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.InWeakEnemyDefenseBuff
+In Normal Attack Critical Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.InNormalAttackCriticalBuff
+In Style Skill Critical Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.InStyleSkillCriticalBuff
+In OTActive Skill Attack Critical Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.InOTActiveSkillAttackCriticalBuff
+In Player Air Attack Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.InPlayerAirAttackBuff
+In Player Air Defense Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.InPlayerAirDefenseBuff
+In Player Air Critical Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.InPlayerAirCriticalBuff
+On Attack Bite Gauge Rate Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.OnAttackBiteGaugeRateBuff
+On Crazy Dash Bite Gauge Rate Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.OnCrazyDashBiteGaugeRateBuff
+Increase Buff Remain Time,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.IncreaseBuffRemainTime
+Killjoy,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.Killjoy
+Boss Balrog,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.BossBalrog
+Max HPUp Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.MaxHPUpBuff
+OTEnergy Value Additive,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.OTEnergyValueAdditive
+Active Skill Enhancement Left Arm Equipment OT,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.ActiveSkillEnhancementLeftArmEquipmentOT
+Granting Attack And Defence Level Up When Hit Point Less,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.GrantingAttackAndDefenceLevelUpWhenHitPointLess
+Zombie Style Zombie Shout,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.ZombieStyleZombieShout
+Auto Skill Enhancement Leg Equipment OT,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.AutoSkillEnhancementLegEquipmentOT
+Level Card Luck Up,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.LevelCardLuckUp
+Killer Move,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.KillerMove
+Style Skill Cooldown Reduction When Active Critical,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.StyleSkillCooldownReductionWhenActiveCritical
+In Remin HPRate Defense Buff,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.InReminHPRateDefenseBuff
+Boss Wyvern,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.BossWyvern
+Auto Skill Enhancement Head Equipment OT,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.AutoSkillEnhancementHeadEquipmentOT
+Burn Resistance,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.BurnResistance
+Zombie Style Serial Bites,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.ZombieStyleSerialBites
+Granting Defence Level Up On Instant Skill Every Five Times,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.GrantingDefenceLevelUpOnInstantSkillEveryFiveTimes
+Decrease Debuff Remain Time,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.DecreaseDebuffRemainTime
+Gutsy Zombie,shop_observed_base_receipt,(none),LevelUpReceipt.Receipt.GutsyZombie
+Zombie Style Skill Level Enhancement,purchased_tier_receipt,Uncommon,LevelUpReceipt.Receipt.ZombieStyleSkillLevelEnhancement.Uncommon
+Zombie Style Skill Level Enhancement,purchased_tier_receipt,Epic,LevelUpReceipt.Receipt.ZombieStyleSkillLevelEnhancement.Epic
+Increase Buff Remain Time,purchased_tier_receipt,Common,LevelUpReceipt.Receipt.IncreaseBuffRemainTime.Common
+Boss Balrog,purchased_tier_receipt,Common,LevelUpReceipt.Receipt.BossBalrog.Common
+Max HPUp Buff,purchased_tier_receipt,Common,LevelUpReceipt.Receipt.MaxHPUpBuff.Common
+Active Skill Enhancement Left Arm Equipment OT,purchased_tier_receipt,Uncommon,LevelUpReceipt.Receipt.ActiveSkillEnhancementLeftArmEquipmentOT.Uncommon
+OTEnergy Value Additive,purchased_tier_receipt,Common,LevelUpReceipt.Receipt.OTEnergyValueAdditive.Common
+Killjoy,purchased_tier_receipt,Common,LevelUpReceipt.Receipt.Killjoy.Common
+OTEnergy Value Additive,purchased_tier_receipt,Uncommon,LevelUpReceipt.Receipt.OTEnergyValueAdditive.Uncommon
+Killjoy,purchased_tier_receipt,Uncommon,LevelUpReceipt.Receipt.Killjoy.Uncommon
+Max HPUp Buff,purchased_tier_receipt,Uncommon,LevelUpReceipt.Receipt.MaxHPUpBuff.Uncommon
+Increase Buff Remain Time,purchased_tier_receipt,Uncommon,LevelUpReceipt.Receipt.IncreaseBuffRemainTime.Uncommon
+Auto Skill Enhancement Leg Equipment OT,purchased_tier_receipt,Common,LevelUpReceipt.Receipt.AutoSkillEnhancementLegEquipmentOT.Common
+Auto Skill Enhancement Leg Equipment OT,purchased_tier_receipt,Rare,LevelUpReceipt.Receipt.AutoSkillEnhancementLegEquipmentOT.Rare
+Level Card Luck Up,purchased_tier_receipt,Uncommon,LevelUpReceipt.Receipt.LevelCardLuckUp.Uncommon
+Zombie Style Zombie Shout,purchased_tier_receipt,Uncommon,LevelUpReceipt.Receipt.ZombieStyleZombieShout.Uncommon
+Auto Skill Enhancement Head Equipment OT,purchased_tier_receipt,Common,LevelUpReceipt.Receipt.AutoSkillEnhancementHeadEquipmentOT.Common
+Killer Move,purchased_tier_receipt,Common,LevelUpReceipt.Receipt.KillerMove.Common
+Boss Wyvern,purchased_tier_receipt,Common,LevelUpReceipt.Receipt.BossWyvern.Common
+Style Skill Cooldown Reduction When Active Critical,purchased_tier_receipt,Uncommon,LevelUpReceipt.Receipt.StyleSkillCooldownReductionWhenActiveCritical.Uncommon
+OTEnergy Value Additive,purchased_tier_receipt,Rare,LevelUpReceipt.Receipt.OTEnergyValueAdditive.Rare
+Level Card Luck Up,purchased_tier_receipt,Rare,LevelUpReceipt.Receipt.LevelCardLuckUp.Rare
+Level Card Luck Up,purchased_tier_receipt,Epic,LevelUpReceipt.Receipt.LevelCardLuckUp.Epic
+Auto Skill Enhancement Head Equipment OT,purchased_tier_receipt,Rare,LevelUpReceipt.Receipt.AutoSkillEnhancementHeadEquipmentOT.Rare
+Zombie Style Serial Bites,purchased_tier_receipt,Uncommon,LevelUpReceipt.Receipt.ZombieStyleSerialBites.Uncommon
+Burn Resistance,purchased_tier_receipt,Epic,LevelUpReceipt.Receipt.BurnResistance.Epic
+Granting Defence Level Up On Instant Skill Every Five Times,purchased_tier_receipt,Uncommon,LevelUpReceipt.Receipt.GrantingDefenceLevelUpOnInstantSkillEveryFiveTimes.Uncommon
+Style Skill Cooldown Reduction When Active Critical,purchased_tier_receipt,Epic,LevelUpReceipt.Receipt.StyleSkillCooldownReductionWhenActiveCritical.Epic
+Granting Attack And Defence Level Up When Hit Point Less,purchased_tier_receipt,Epic,LevelUpReceipt.Receipt.GrantingAttackAndDefenceLevelUpWhenHitPointLess.Epic
+In Remin HPRate Defense Buff,purchased_tier_receipt,Rare,LevelUpReceipt.Receipt.InReminHPRateDefenseBuff.Rare
+Killjoy,purchased_tier_receipt,Rare,LevelUpReceipt.Receipt.Killjoy.Rare
+Decrease Debuff Remain Time,purchased_tier_receipt,Common,LevelUpReceipt.Receipt.DecreaseDebuffRemainTime.Common
