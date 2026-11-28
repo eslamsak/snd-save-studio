@@ -1,0 +1,2 @@
+# Windows EXE build dependency. Users running from Python source do not need this.
+pyinstaller==6.22.3
