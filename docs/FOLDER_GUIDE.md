@@ -1,30 +1,26 @@
-# Clear folder structure
+# Folder structure (experimental beta)
 
 ```text
 SND_Save_Studio_v3.4/
-│  00_READ_ME_FIRST.txt         ← Start here
-│  SETUP_WINDOWS.cmd            ← Double-click ONCE for Python environment
-│  RUN_EDITOR.cmd               ← Double-click to run after setup
-│  BUILD_WINDOWS_PORTABLE.cmd   ← Create fastest portable Windows app
-│  BUILD_WINDOWS_ONE_EXE.cmd    ← Optional convenience EXE
-│  requirements.txt             ← Python runtime dependency
-│  requirements-build.txt       ← Windows packaging dependency
-│  launch_snd.py                ← Entry point for EXE builds
+│  START_EDITOR.cmd              <- Double-click to start (offers first-run setup)
+│  RUN_EDITOR.cmd                <- Alternative shortcut to START_EDITOR
+│  SETUP_WINDOWS.cmd             <- Installs Python dependencies locally
+│  BUILD_WINDOWS_PORTABLE.cmd    <- Optional folder-based Windows EXE build
+│  BUILD_WINDOWS_ONE_EXE.cmd     <- Optional one-file EXE build
+│  requirements.txt             <- Editor's Python dependency
+│  requirements-build.txt       <- Optional Windows build dependency
+│  launch_snd.py                <- Entry point used for EXE builds
 │
-├─ save_editor/                ← Real program source
-│  ├─ app.py                   ← Graphical interface
-│  ├─ core/                    ← Save parsing, encryption and write safety
-│  ├─ ui/                      ← Interface workspaces
-│  └─ data/                    ← Static reference tables and ORIGINAL icons/art
-│     └─ ui/
-│        ├─ hero_art.png
-│        └─ icons/              ← Small original icons
-├─ assets/                     ← Program icon for Windows packaging
-├─ docs/                       ← User and developer instructions
-├─ tests/                      ← Automated checks
-└─ tools/                      ← Diagnostics and release hygiene tools
+├─ save_editor/                  <- Real Python application
+│  ├─ app.py                     <- Graphical editor
+│  ├─ core/                      <- Parsing, encryption and save safety
+│  ├─ ui/                        <- Editor workspaces
+│  └─ data/ui/                   <- Original app art and small icons
+├─ assets/                       <- Windows app icon
+├─ docs/                         <- Install, limitations and safety documentation
+├─ tests/                        <- Automated tests
+├─ tools/                        <- Developer inspection tools
+└─ .github/workflows/            <- Manual unsigned Windows build action
 ```
 
-**Not part of this package:** user save files, backups, game assets, compiled executables, third-party installers or nested archives.
-
-After setup/build you will see `.venv/`, `.build_env/`, `build/` or `dist/`; they are generated on your own PC and are not shipped in the source ZIP.
+The app has **not** been fully tested against all save/game versions. Original game save files and prebuilt EXEs are **not included**. Any `.venv/`, `.build_env/`, `dist/` or `build/` folders are generated locally when needed.
