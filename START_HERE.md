@@ -1,22 +1,18 @@
-# SND Save Studio v3.4 — source-only package
+# Start here — SND Save Studio v3.4 Experimental Beta
 
-**What is included:** Python GUI and parser sources; original decorative sprites; tests and documentation; editable references.
+**This software is under development. It is not fully validated in Windows or the latest game version.**
 
-**What is not included:** Windows launcher scripts, prebuilt executables, game save files, user backups, nested ZIPs, or game sprite extractions.
+## Run (Windows)
+1. Install Python 3 for Windows with Tcl/Tk support.
+2. Download and extract this repository to a new folder outside the game directory.
+3. Double-click `START_EDITOR.cmd`. Confirm first-run dependency installation when asked.
+4. Once open, work on a copy of your game save and use `Export Verified Copy`.
 
-## Run using Python 3
+## Optional app without Python at runtime
+- On Windows, double-click `BUILD_WINDOWS_PORTABLE.cmd` to build a standalone folder in `dist/SND_Save_Studio/`.
+- Or use `BUILD_WINDOWS_ONE_EXE.cmd` for an optional single executable.
+- GitHub Actions also contains a manually triggered portable Windows test build.
 
-```powershell
-py -3 -m pip install -r requirements.txt
-py -3 -m save_editor
-```
+Built binaries are **unsigned and not independently scanned**. No prebuilt verified executable is included. Do not bypass antivirus warnings.
 
-Optional isolated install: `py -3 -m venv .venv` and then `.venv\Scripts\python.exe -m pip install -r requirements.txt`. Run with `.venv\Scripts\python.exe -m save_editor`.
-
-The full Windows **Build Kit** package provides guided `SETUP_WINDOWS.cmd` and portable/one-file EXE builds.
-
-Opening and editing is not the same as writing: use Review & Save → **Export Verified Copy** to create a separate validated file.
-
-## Reviewer note
-
-The program uses `cryptography` for AES and checks local processes with Windows `tasklist` before modifying an installed save. No deliberate network/telemetry functions are in the GUI source. Source contains a game-derived key used to parse files; verify redistribution rights before publication. This package has **not** been independently antivirus scanned or tested against the live Windows game.
+Read `docs/WINDOWS_INSTALL.md` and `docs/RELEASE_STATUS.md` for detailed directions and the known limitations. No complete-save or achievement unlock is guaranteed.
