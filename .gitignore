@@ -1,0 +1,12 @@
+.venv/
+.build_env/
+__pycache__/
+*.pyc
+build/
+dist/
+*.sav
+*.zip
+*_Backups/
+.env
+*.pem
+*.key
