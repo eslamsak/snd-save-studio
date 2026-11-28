@@ -1,20 +1,17 @@
-SND SAVE STUDIO v3.4 — SOURCE-ONLY NEXUS REVIEW PACKAGE
+SND SAVE STUDIO v3.4 — EXPERIMENTAL BETA
 
-This ZIP contains original Python source code and static artwork.
-NO executable, DLL, batch script, nested archive or user save is included.
+THIS PROGRAM IS NOT YET FINISHED OR FULLY TESTED. Back up your saves.
 
-WINDOWS INSTALLATION (Python needed):
-1. Install Python 3 from https://www.python.org/downloads/windows/
-2. Extract this ZIP into a new folder (not the game folder).
-3. Open Windows Terminal in that folder.
-4. Run: py -3 -m pip install -r requirements.txt
-5. Run: py -3 -m save_editor
+WINDOWS — SIMPLE START:
+1. Install Python 3 with Tcl/Tk support from python.org.
+2. Extract this folder outside the game installation.
+3. Double-click START_EDITOR.cmd. Approve local dependency installation the first time.
+4. Use Export Verified Copy instead of overwriting your original save.
 
-HOW TO USE:
-- Open a copy of SlotData00.sav or SystemData.sav.
-- Choose Gear Max or other tools, then review.
-- Export Verified Copy first. Never send your private saves to strangers.
+OPTIONAL EXE BUILD:
+- BUILD_WINDOWS_PORTABLE.cmd creates a Windows portable-folder build.
+- BUILD_WINDOWS_ONE_EXE.cmd creates an optional standalone EXE.
+- Builds are unsigned and not independently tested/scanned.
 
-THERE IS NO EXE HERE; FOR AN EXE USE THE SEPARATE WINDOWS BUILD KIT.
-100% game completion is NOT certified.
-See SOURCE_PACKAGE_README.md and docs/SECURITY_AND_RELEASE.md.
+Neither a verified 100%-complete save nor a precompiled EXE is supplied.
+Read docs/WINDOWS_INSTALL.md and docs/RELEASE_STATUS.md for details.
