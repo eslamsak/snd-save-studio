@@ -1,0 +1,39 @@
+name: Build Windows BETA (manual, unsigned)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-portable:
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install source and build dependencies
+        run: python -m pip install -r requirements.txt -r requirements-build.txt
+      - name: Check source release hygiene
+        run: python -m tools.release_audit
+      - name: Run source tests
+        run: python -m unittest discover -s tests -p "test_*.py"
+      - name: Build unsigned portable Windows app
+        run: python -m PyInstaller --clean --noconfirm --onedir --windowed --noupx --name SND_Save_Studio --icon assets/SND_Save_Studio.ico --collect-data save_editor launch_snd.py
+      - name: Archive and hash output
+        shell: pwsh
+        run: |
+          Compress-Archive -Path dist/SND_Save_Studio -DestinationPath SND_Save_Studio_v3.4_Windows_Portable_BETA.zip
+          (Get-FileHash SND_Save_Studio_v3.4_Windows_Portable_BETA.zip -Algorithm SHA256).Hash | Out-File -Encoding ascii SHA256.txt
+      - name: Save build output for review (not a public release)
+        uses: actions/upload-artifact@v4
+        with:
+          name: SND-Portable-Windows-BETA-UNVERIFIED
+          path: |
+            SND_Save_Studio_v3.4_Windows_Portable_BETA.zip
+            SHA256.txt
+          if-no-files-found: error
