@@ -7,21 +7,22 @@ import tkinter as tk
 from pathlib import Path
 from tkinter import ttk
 
-NAV_BG = '#171b36'
-NAV_PANEL = '#262b4e'
-NAV_ACTIVE = '#6153bf'
+NAV_BG = '#101929'
+NAV_PANEL = '#24203a'
+NAV_ACTIVE = '#762d85'
 NAV_FG = '#f2f4ff'
 NAV_MUTED = '#aeb8d6'
 
 # Named tabs are supplied by the host editor: no duplicate routing logic.
 NAV_GROUPS = (
-    ('START', ('Home', 'Review & Save')),
+    ('START', ('Quick Add', 'Home', 'Review & Save')),
     ('EDIT YOUR SAVE', ('Gear Max', 'Bulk Workshop', 'Money & Materials', 'Skills & XP', 'Items & Gear')),
     ('PROGRESSION', ('Completion Audit', 'Zombie Receipt Lab', 'Story & Stats', 'Game Settings')),
     ('RESEARCH & ADVANCED', ('Advanced / Compare', 'Reference Explorer', 'OT Equipment Studio', 'Effects Library', 'Abilities (experimental flags)')),
 )
 
 NAV_CAPTIONS = {
+    'Quick Add': 'Quick Add • loot forge',
     'Home': 'Overview',
     'Gear Max': 'Equipment • Gear Max',
     'Review & Save': 'Review & export',
@@ -33,7 +34,7 @@ NAV_CAPTIONS = {
     'Reference Explorer': 'Reference Explorer',
     'Effects Library': 'Effects Library',
     'Zombie Receipt Lab': 'Zombie receipts',
-    'Completion Audit': 'Completion audit (read-only)',
+    'Completion Audit': 'Progression studio',
     'Dungeon Timer': 'Dungeon timer',
     'Abilities (experimental flags)': 'Ability flags',
     'Story & Stats': 'Story & stats',
@@ -42,6 +43,7 @@ NAV_CAPTIONS = {
 }
 
 NAV_SEARCH_TEXT = {
+    'Quick Add': 'add missing organs equipment forge unlock recipes receipts easy',
     'Home': 'home dashboard overview quick actions',
     'Gear Max': 'max all equipment skill levels mass edit rewarded gear multi select',
     'Review & Save': 'review validate save export backup changes',
@@ -53,7 +55,7 @@ NAV_SEARCH_TEXT = {
     'Reference Explorer': 'search filter compare all equipment inventory ids',
     'Effects Library': 'skills effects descriptions trigger condition catalogue',
     'Zombie Receipt Lab': 'zombie rarity epic legendary receipts experimental',
-    'Completion Audit': '100 percent complete progress story achievements inventory unlocked dungeon collection',
+    'Completion Audit': 'compare reference save missing organs progress story achievements inventory unlocked dungeon collection',
     'Dungeon Timer': 'dungeon timer levels time',
     'Abilities (experimental flags)': 'unlock ability actions flags',
     'Story & Stats': 'story missions gameplay statistics',
@@ -64,7 +66,7 @@ NAV_SEARCH_TEXT = {
 
 class NavigationSidebar(tk.Frame):
     """Collapsible, scrollable and keyboard-friendly navigation with visible grouping."""
-    SIMPLE_TABS = frozenset({'Home','Review & Save','Gear Max','Bulk Workshop',
+    SIMPLE_TABS = frozenset({'Quick Add','Home','Review & Save','Gear Max','Bulk Workshop',
                             'Money & Materials','Skills & XP','Completion Audit'})
 
     def __init__(self, master, on_select, simple_mode=True, easy_mode_variable=None, on_toggle=None):
@@ -128,7 +130,7 @@ class NavigationSidebar(tk.Frame):
                             activebackground='#56324f',activeforeground='#ffffff',
                             command=lambda t=tab:self._on_select(t),takefocus=True)
                 icon_name={
-                    'Home':'home','Review & Save':'review','Gear Max':'gear','Bulk Workshop':'bulk',
+                    'Quick Add':'items','Home':'home','Review & Save':'review','Gear Max':'gear','Bulk Workshop':'bulk',
                     'Money & Materials':'wallet','Skills & XP':'skills','Items & Gear':'items',
                     'Completion Audit':'completion','Zombie Receipt Lab':'receipts','Story & Stats':'story',
                     'Game Settings':'settings','Advanced / Compare':'atlas','Reference Explorer':'compare',

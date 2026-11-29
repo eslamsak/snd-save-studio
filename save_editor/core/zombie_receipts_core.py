@@ -5,6 +5,7 @@ This is NOT a working Legendary-only runtime mod. Export separate test copies on
 """
 from __future__ import annotations
 import csv
+from bisect import bisect_left
 from collections import Counter
 from pathlib import Path
 import re
@@ -31,6 +32,7 @@ def purchased_receipts(parser: InnerParser):
     n=parser.pathmap.get(PURCHASED)
     require(n is not None and n.type=='SetProperty', 'Purchased Zombie receipt set not found. Use SlotData00.sav')
     result=[]
+    keys=sorted(parser.pathmap)
     for ix in range(n.meta['count']):
         entry=parser.pathmap.get(f'{PURCHASED}[{ix}]')
         tag_node=parser.pathmap.get(f'{PURCHASED}[{ix}].TagName')
@@ -39,7 +41,9 @@ def purchased_receipts(parser: InnerParser):
         split=split_tier(tag_node.value)
         require(split is not None, 'Unknown purchased receipt name or tier: '+str(tag_node.value))
         # Restrict to expected simple GameplayTag record; don't delete opaque fields.
-        children=[x for x in parser.nodes if x.path.startswith(entry.path+'.')]
+        prefix=entry.path+'.'
+        start=bisect_left(keys,prefix);end=bisect_left(keys,prefix+'\U0010ffff')
+        children=[parser.pathmap[k] for k in keys[start:end] if k.startswith(prefix)]
         require(len(children)==1 and children[0] is tag_node, 'Purchased entry has extra fields; abort')
         result.append({'index':ix,'skill':split[0],'tier':split[1], 'tag':tag_node.value,
                        'start':entry.start,'end':entry.end})

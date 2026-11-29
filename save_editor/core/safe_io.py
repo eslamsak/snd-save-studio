@@ -30,7 +30,7 @@ def write_verified_new_copy(destination: Path, encrypted: bytes) -> Path:
         if saved!=encrypted:raise SaveError('The saved copy is not byte-identical to the validated output.')
         _, clear_again, _=unwrap(saved)
         if clear_again!=clear:raise SaveError('The saved copy failed encrypted round-trip verification.')
-        InnerParser(clear_again)
+        # Identical plaintext was already fully parsed before writing.
         return destination
     except BaseException:
         if created:

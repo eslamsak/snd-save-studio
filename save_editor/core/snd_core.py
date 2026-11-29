@@ -560,6 +560,8 @@ KNOWN_UNLOCK_TAGS = (
     'StoryProgress.Unlock.InstantSkillAction',
     'StoryProgress.Unlock.EnemyEXAttack',
     'StoryProgress.Unlock.DavyBurstAction',
+    'StoryProgress.Unlock.DullahanAttachHead',
+    'StoryProgress.Unlock.KOM2SecondBattle',
 )
 UNLOCK_PATH = 'Data.GameProgress.StoryProgress.OverwriteUnlockFlags'
 

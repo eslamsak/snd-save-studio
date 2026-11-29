@@ -1,5 +1,4 @@
 """Read-only progress inventory. No fabricated completion percentages or save edits."""
-from collections import defaultdict
 from datetime import datetime, timezone
 
 PROGRESSION_GROUPS = (
@@ -8,7 +7,7 @@ PROGRESSION_GROUPS = (
     'ZombieSkillShopProgress', 'DavyTaskProgress', 'WishListProgress',
     'PersistentGrowProgress', 'TabletMenuProgress', 'BearCosmeticsProgress',
     'EncyclopediaProgress', 'BgmMenuProgress', 'TipsProgress',
-    'EquipmentBadgeProgress', 'CommonMenuProgress',
+    'EquipmentBadgeProgress', 'CommonMenuProgress', 'DungeonBattleBGMPlaylist',
 )
 
 def inspect_progress(nodes):

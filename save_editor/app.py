@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Stupid Never Dies — SND Save Studio v3.4.0
+Stupid Never Dies — SND Save Studio v3.6.0
 Uses the verified snd_core.py AES-256-ECB, MD5->UE-StrCrc32 DataHash, and UE 5.4 GVAS v3 engine.
 """
 from __future__ import annotations
@@ -22,6 +22,7 @@ from .ui.gear_max_ui import GearMaxPage
 from .ui.effects_browser_ui import EffectsBrowser
 from .ui.field_atlas_ui import FieldAtlas
 from .ui.completion_audit_ui import CompletionAuditPage
+from .ui.quick_add_ui import QuickAddPage
 from .core.field_atlas import field_status, validate_edit
 from .ui.bulk_workshop_ui import BulkWorkshop
 from .ui.zombie_receipts_ui import ZombieReceiptsPage
@@ -37,9 +38,10 @@ from .core.snd_core import (
     report_for_save
 )
 
-VERSION = '3.4.0'  # visual navigation and safer copy-first workflow
+VERSION = '3.6.0'  # visual navigation and safer copy-first workflow
 
 TAB_DASHBOARD = 'Home'
+TAB_QUICK_ADD = 'Quick Add'
 TAB_REFERENCE = 'Reference Explorer'
 TAB_WALLET    = 'Money & Materials'
 TAB_SKILLS    = 'Skills & XP'
@@ -58,6 +60,7 @@ TAB_REVIEW    = 'Review & Save'
 
 ALL_TABS = (
     TAB_DASHBOARD,
+    TAB_QUICK_ADD,
     TAB_REFERENCE,
     TAB_WALLET,
     TAB_SKILLS,
@@ -76,6 +79,8 @@ ALL_TABS = (
 )
 
 ACTION_TAG_INFO = {
+    'StoryProgress.Unlock.DullahanAttachHead': ('Dullahan head attachment', 'Observed in a later save. Experimental; does not complete the story.'),
+    'StoryProgress.Unlock.KOM2SecondBattle': ('KOM2 second battle', 'Observed in a later save. Experimental; dependent story records may be required.'),
     'StoryProgress.Unlock.BiteAction': (
         'Bite Action',
         'Bite action: a progression record that may enable biting weakened enemies.'
@@ -345,7 +350,7 @@ def classify_node(parser: InnerParser, node, ctx: str) -> tuple[str, str, str, s
 class CompleteSaveEditor(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title(f'SND Save Studio  •  v{VERSION}  •  Safe Visual Edition')
+        self.title(f'SND Save Studio  •  v{VERSION}  •  Loot Workshop • Experimental Beta')
         self.geometry('1320x840')
         self.minsize(1020, 700)
         self._prefs = read_preferences()
@@ -370,6 +375,7 @@ class CompleteSaveEditor(tk.Tk):
         self.gear_effect_plans: dict[int,list[EffectSpec]] = {}
         self.gear_plan_permissions: dict[int,dict] = {}  # experimental scope, guarded again during final save
         self.pending_library_effect = None
+        self.quick_page = None
         self.tab_gear_lab = TAB_GEAR_LAB
         self.tab_review = TAB_REVIEW
 
@@ -414,10 +420,10 @@ class CompleteSaveEditor(tk.Tk):
         st.configure('Sub.TLabel', background='#f5f6fb', foreground='#475569', font=('Segoe UI', 10))
         st.configure('TButton', font=('Segoe UI', 10), padding=(10, 6))
         st.configure('Nav.TButton', font=('Segoe UI', 10), anchor='w', padding=(11, 5))
-        st.configure('NavActive.TButton', foreground='#ffffff', background='#6153bf', font=('Segoe UI', 10, 'bold'), anchor='w', padding=(11, 5))
-        st.map('NavActive.TButton', background=[('active', '#493e9c')])
-        st.configure('Accent.TButton', foreground='#ffffff', background='#6153bf', font=('Segoe UI', 10, 'bold'), padding=(12, 7))
-        st.map('Accent.TButton', background=[('active', '#493e9c')])
+        st.configure('NavActive.TButton', foreground='#ffffff', background='#762d85', font=('Segoe UI', 10, 'bold'), anchor='w', padding=(11, 5))
+        st.map('NavActive.TButton', background=[('active', '#572166')])
+        st.configure('Accent.TButton', foreground='#ffffff', background='#762d85', font=('Segoe UI', 10, 'bold'), padding=(12, 7))
+        st.map('Accent.TButton', background=[('active', '#572166')])
         st.configure('Experiment.TButton', foreground='#12315a',background='#dfebfc',
                      font=('Segoe UI',10,'bold'),padding=(10,7))
         st.map('Experiment.TButton', background=[('active','#c4dafa')])
@@ -437,18 +443,18 @@ class CompleteSaveEditor(tk.Tk):
     def _build_shell(self):
         # Minimal header: save actions remain visible; seldom-used controls live
         # in a discoverable File or Appearance menu.
-        top = tk.Frame(self, bg='#171b36', padx=17, pady=12)
+        top = tk.Frame(self, bg='#101929', padx=17, pady=12)
         top.pack(fill='x')
-        tk.Label(top, text='SND', bg='#6153bf', fg='white', font=('Segoe UI', 16, 'bold'),
+        tk.Label(top, text='SND', bg='#762d85', fg='white', font=('Segoe UI', 16, 'bold'),
                  padx=10, pady=5).pack(side='left')
-        titlebox = tk.Frame(top, bg='#171b36')
+        titlebox = tk.Frame(top, bg='#101929')
         titlebox.pack(side='left', padx=(12,0))
-        tk.Label(titlebox, text='SAVE STUDIO', bg='#171b36', fg='#f1f6ff',
+        tk.Label(titlebox, text='SAVE STUDIO', bg='#101929', fg='#f1f6ff',
                  font=('Segoe UI', 17, 'bold')).pack(anchor='w')
         tk.Label(titlebox, text=f'v{VERSION}  |  Offline  |  Changes are staged, never silently saved',
-                 bg='#171b36', fg='#cfb4ce',font=('Segoe UI',9)).pack(anchor='w')
+                 bg='#101929', fg='#cfb4ce',font=('Segoe UI',9)).pack(anchor='w')
 
-        actions = tk.Frame(top,bg='#171b36')
+        actions = tk.Frame(top,bg='#101929')
         actions.pack(side='right')
         ttk.Button(actions,text='Find save',command=self.find_file).pack(side='left',padx=4)
         ttk.Button(actions,text='Open save…',style='Accent.TButton',command=self.open_file).pack(side='left',padx=4)
@@ -501,7 +507,7 @@ class CompleteSaveEditor(tk.Tk):
         self.status_label = tk.Label(foot, textvariable=self.status_var, bg='#e9dfeb', fg='#60485e',
                font=('Segoe UI',9),anchor='w',justify='left')
         self.status_label.pack(side='left',fill='x',expand=True)
-        ttk.Button(foot, text='Review / Export safely →', style='Accent.TButton', command=lambda: self.switch_tab(TAB_REVIEW)).pack(side='right')
+        self.footer_action=ttk.Button(foot,text='Review / Export safely →',style='Accent.TButton',command=lambda:self.switch_tab(TAB_REVIEW));self.footer_action.pack(side='right')
 
         self.switch_tab(TAB_DASHBOARD)
 
@@ -541,8 +547,8 @@ class CompleteSaveEditor(tk.Tk):
     def show_getting_started(self):
         messagebox.showinfo('Save Studio — quick start',
             '1. CLOSE THE GAME and click Find my save.\n'
-            '2. Use Gear Max, Currency & Organs or Bulk edits.\n'
-            '3. Open Review & export to inspect every staged change.\n'
+            '2. Use Quick Add to add organs, equipment or receipts; or use regular editing tools.\n'
+            '3. Quick Add has its own Save New Copy button. Regular tools use Review & export.\n'
             '4. Export a separate copy before installing.\n\n'
             'SAFETY: Your game save is not changed while browsing or staging. '
             'Direct install creates a timestamped backup and validates the output.\n\n'
@@ -558,6 +564,7 @@ class CompleteSaveEditor(tk.Tk):
         self.apply_table_density(save=False)
 
     def _close_editor(self):
+        if not self._confirm_quick_leave():return
         if self.changes or self.added_tags or self.gear_effect_plans:
             if not messagebox.askyesno('Discard staged edits?',
                    'Some changes have not been exported or installed. Close anyway?',parent=self):
@@ -673,6 +680,7 @@ class CompleteSaveEditor(tk.Tk):
 
     def _update_badges(self):
         total_edits = len(self.changes) + len(self.added_tags) + len(self.gear_effect_plans)
+        if self.quick_page is not None and self.quick_page.pending:total_edits += len(self.quick_page.log)
         if self.file and self.parser:
             cls_short = self.header['class'].split('.')[-1] if self.header else ''
             self.file_banner_lbl.configure(
@@ -756,6 +764,7 @@ class CompleteSaveEditor(tk.Tk):
             self.load(Path(name))
 
     def load(self, path: Path):
+        if not self._confirm_quick_leave():return
         if (self.changes or self.added_tags or self.gear_effect_plans) and not messagebox.askyesno(
             'Discard Unsaved Changes?',
             'Loading another save file will discard your current unsaved changes. Continue?',
@@ -766,6 +775,7 @@ class CompleteSaveEditor(tk.Tk):
             raw = path.read_bytes()
             wrapper, plain, header = unwrap(raw)
             parser = InnerParser(plain)
+            self.quick_page = None
             self.file = path
             self.raw = raw
             self.wrapper = wrapper
@@ -784,7 +794,7 @@ class CompleteSaveEditor(tk.Tk):
             if 'RmoSystemSaveGame' in header['class']:
                 self.switch_tab(TAB_SETTINGS)
             else:
-                self.switch_tab(TAB_DASHBOARD)
+                self.switch_tab(TAB_QUICK_ADD)
         except Exception as e:
             self.alert(e)
 
@@ -792,7 +802,17 @@ class CompleteSaveEditor(tk.Tk):
     # TAB ROUTING
     # =========================================================================
 
+    def _confirm_quick_leave(self):
+        page = self.quick_page
+        return not (page is not None and page.winfo_exists() and page.pending) or messagebox.askyesno('Discard workshop additions?', 'Quick Add has unsaved additions. Export your new copy first, or discard these additions and continue.',parent=self)
+
     def switch_tab(self, tab: str):
+        if self.quick_page is not None and self.quick_page.winfo_exists():
+            if tab == TAB_QUICK_ADD:return
+            if not self._confirm_quick_leave():return
+            self.quick_page = None
+        if tab == TAB_QUICK_ADD and (self.changes or self.added_tags or self.gear_effect_plans):
+            messagebox.showinfo('Regular changes pending','Export or discard regular staged changes before opening Quick Add.',parent=self);return
         if self.easy_mode.get() and tab not in self.sidebar.SIMPLE_TABS:
             self.easy_mode.set(False)
             self.sidebar.set_simple_mode(False)
@@ -801,6 +821,8 @@ class CompleteSaveEditor(tk.Tk):
             self.after_cancel(self._search_after)
             self._search_after = None
         self.active_tab.set(tab)
+        if tab==TAB_QUICK_ADD and self.parser is not None:self.footer_action.pack_forget()
+        elif not self.footer_action.winfo_manager():self.footer_action.pack(side='right')
         self.sidebar.select(tab)
         for child in self.workspace.winfo_children():
             child.destroy()
@@ -815,6 +837,11 @@ class CompleteSaveEditor(tk.Tk):
 
         if tab == TAB_DASHBOARD:
             self._render_dashboard()
+        elif tab == TAB_QUICK_ADD:
+            if 'SlotSaveGame' in self.header['class']:
+                self.quick_page = QuickAddPage(self,self.workspace);self.quick_page.pack(fill='both',expand=True)
+            else:
+                ttk.Label(self.workspace,text='Open SlotData00.sav to add items.',style='Section.TLabel').pack(pady=30)
         elif tab == TAB_REFERENCE:
             if 'SlotSaveGame' in self.header['class']:
                 ReferenceExplorer(self, self.workspace).pack(fill='both', expand=True)
@@ -872,18 +899,18 @@ class CompleteSaveEditor(tk.Tk):
         host=tk.Frame(self.workspace,bg='#ffffff',padx=20,pady=16,
                       highlightthickness=1,highlightbackground='#d9dfed')
         host.pack(fill='both',expand=True,pady=(4,9))
-        top=tk.Frame(host,bg='#171b36',padx=18,pady=12)
+        top=tk.Frame(host,bg='#101929',padx=18,pady=12)
         top.pack(fill='x',pady=(0,16))
         art_path=Path(__file__).parent/'data'/'ui'/'hero_art.png'
         try:
             self.welcome_art=tk.PhotoImage(file=str(art_path))
-            tk.Label(top,image=self.welcome_art,bg='#171b36',bd=0).pack(side='right')
+            tk.Label(top,image=self.welcome_art,bg='#101929',bd=0).pack(side='right')
         except (tk.TclError,OSError):pass
-        tk.Label(top,text='WELCOME TO SAVE STUDIO',bg='#171b36',fg='#b6b1ff',
+        tk.Label(top,text='WELCOME TO SAVE STUDIO',bg='#101929',fg='#b6b1ff',
                  font=('Segoe UI',10,'bold')).pack(anchor='w',pady=(4,8))
-        tk.Label(top,text='Your save. Your rules.',bg='#171b36',fg='#ffffff',
+        tk.Label(top,text='Your save. Your rules.',bg='#101929',fg='#ffffff',
                  font=('Segoe UI',22,'bold')).pack(anchor='w',pady=(0,6))
-        tk.Label(top,text='Edit confidently. Export a verified copy first.',bg='#171b36',fg='#cfcee9',
+        tk.Label(top,text='Edit confidently. Export a verified copy first.',bg='#101929',fg='#cfcee9',
                  font=('Segoe UI',11),wraplength=460,justify='left').pack(anchor='w')
         steps=tk.Frame(host,bg='#ffffff');steps.pack(fill='x',pady=(0,14))
         step_data=[('01  OPEN','Choose your save','Use a copy or let Studio find your files.'),
@@ -945,13 +972,14 @@ class CompleteSaveEditor(tk.Tk):
         tk.Label(flow,text='01   SAVE LOADED    →    02   CHOOSE CHANGES    →    03   REVIEW & EXPORT',
                  bg='#eef0fa',fg='#4f4aa0',font=('Segoe UI',10,'bold')).pack(side='left')
         ttk.Button(flow,text='Back up now',command=self.backup_now).pack(side='right')
-        hero=tk.Frame(holder,bg='#171b36',padx=15,pady=10);hero.pack(fill='x',pady=(0,12))
+        hero=tk.Frame(holder,bg='#101929',padx=15,pady=10);hero.pack(fill='x',pady=(0,12))
         try:
-            self.dashboard_art=tk.PhotoImage(file=str(Path(__file__).parent/'data'/'ui'/'hero_art.png'))
-            tk.Label(hero,image=self.dashboard_art,bg='#171b36',bd=0).pack(side='right')
+            if not getattr(self,'dashboard_art',None):
+                self.dashboard_art=tk.PhotoImage(file=str(Path(__file__).parent/'data'/'ui'/'hero_art.png'))
+            tk.Label(hero,image=self.dashboard_art,bg='#101929',bd=0).pack(side='right')
         except tk.TclError:pass
-        tk.Label(hero,text='SAVE STUDIO  /  WORKSPACE',bg='#171b36',fg='#f8d8ef',font=('Segoe UI',18,'bold')).pack(anchor='w')
-        tk.Label(hero,text='Browse, adjust, verify — export first, install only if needed.',bg='#171b36',fg='#d5b8d4',font=('Segoe UI',10)).pack(anchor='w',pady=(4,0))
+        tk.Label(hero,text='SAVE STUDIO  /  v3.6 BETA',bg='#101929',fg='#f8d8ef',font=('Segoe UI',18,'bold')).pack(anchor='w')
+        tk.Label(hero,text='Browse, adjust, verify — export first, install only if needed.',bg='#101929',fg='#d5b8d4',font=('Segoe UI',10)).pack(anchor='w',pady=(4,0))
         is_slot='SlotSaveGame' in self.header['class']
         nodes=self.parser.editable_nodes()
         exp=self.parser.pathmap.get('Data.GameProgress.PlayerGrow.TotalExp')
@@ -982,10 +1010,11 @@ class CompleteSaveEditor(tk.Tk):
 
         ttk.Label(holder,text='Where would you like to work?',style='Section.TLabel').pack(anchor='w',pady=(1,7))
         destinations=[
+           ('Quick Add','Add organs, forge gear, unlock receipts',TAB_QUICK_ADD),
            ('Max equipment','Upgrade supported skills on owned gear',TAB_GEAR_MAX),
            ('Currency & organs','Edit owned resources and materials',TAB_WALLET),
            ('Skills & XP','Inspect progression and existing skills',TAB_SKILLS),
-           ('Completion audit','Read-only inventory of progression records',TAB_COMPLETION),
+           ('Progression studio','Compare saves & import missing organs (beta)',TAB_COMPLETION),
            ('Bulk workshop','Apply changes to multiple owned items',TAB_BULK),
            ('Review changes','Export an edited copy safely',TAB_REVIEW),
         ]
@@ -994,7 +1023,7 @@ class CompleteSaveEditor(tk.Tk):
         for i,(label,description,tab) in enumerate(destinations):
             panel=tk.Frame(choices,bg='#ffffff',padx=13,pady=9,highlightthickness=1,highlightbackground='#dfd2e1')
             panel.grid(row=i//2,column=i%2,sticky='nsew',padx=(0,8),pady=(0,7))
-            icon_name={TAB_GEAR_MAX:'gear',TAB_WALLET:'wallet',TAB_SKILLS:'skills',
+            icon_name={TAB_QUICK_ADD:'items',TAB_GEAR_MAX:'gear',TAB_WALLET:'wallet',TAB_SKILLS:'skills',
                        TAB_COMPLETION:'completion',TAB_BULK:'bulk',TAB_REVIEW:'review'}.get(tab,'file')
             glyph=self._get_visual_icon(icon_name,28)
             title_row=tk.Frame(panel,bg='#ffffff');title_row.pack(fill='x')
@@ -1622,6 +1651,8 @@ class CompleteSaveEditor(tk.Tk):
         except Exception as e:self.alert(e)
 
     def restore_backup(self):
+        if self.quick_page is not None and self.quick_page.pending:
+            return self.alert('Export or reset workshop additions before restoring a backup.')
         if not self.file:
             return self.alert('Open the target save file first so the editor knows which slot to restore.')
         try:
