@@ -10,3 +10,5 @@ dist/
 .env
 *.pem
 *.key
+SND_Private_*.json
+SND_Completion_Audit.json

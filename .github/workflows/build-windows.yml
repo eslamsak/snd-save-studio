@@ -27,13 +27,13 @@ jobs:
       - name: Archive and hash output
         shell: pwsh
         run: |
-          Compress-Archive -Path dist/SND_Save_Studio -DestinationPath SND_Save_Studio_v3.4_Windows_Portable_BETA.zip
-          (Get-FileHash SND_Save_Studio_v3.4_Windows_Portable_BETA.zip -Algorithm SHA256).Hash | Out-File -Encoding ascii SHA256.txt
+          Compress-Archive -Path dist/SND_Save_Studio -DestinationPath SND_Save_Studio_v3.6_Windows_Portable_BETA.zip
+          (Get-FileHash SND_Save_Studio_v3.6_Windows_Portable_BETA.zip -Algorithm SHA256).Hash | Out-File -Encoding ascii SHA256.txt
       - name: Save build output for review (not a public release)
         uses: actions/upload-artifact@v4
         with:
           name: SND-Portable-Windows-BETA-UNVERIFIED
           path: |
-            SND_Save_Studio_v3.4_Windows_Portable_BETA.zip
+            SND_Save_Studio_v3.6_Windows_Portable_BETA.zip
             SHA256.txt
           if-no-files-found: error
