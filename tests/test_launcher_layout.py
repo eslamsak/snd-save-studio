@@ -14,10 +14,10 @@ class TestLaunchers(unittest.TestCase):
 
     def test_launchers_do_not_modify_game_saves_directly(self):
         for name in ('START_EDITOR.cmd','RUN_EDITOR.cmd','SETUP_WINDOWS.cmd'):
-            content = (ROOT / name).read_text(encoding='utf-8').lower()
-            self.assertNotIn('slotdata00.sav', content)
-            self.assertNotIn('systemdata.sav', content)
-            self.assertNotIn('powershell -enc', content)
+            text = (ROOT / name).read_text(encoding='utf-8').lower()
+            self.assertNotIn('slotdata00.sav', text)
+            self.assertNotIn('systemdata.sav', text)
+            self.assertNotIn('powershell -enc', text)
 
     def test_beta_caveat_documented(self):
         contents = (ROOT/'docs/RELEASE_STATUS.md').read_text(encoding='utf-8').lower()

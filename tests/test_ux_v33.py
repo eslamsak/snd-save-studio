@@ -13,7 +13,7 @@ class NewUserExperienceTests(unittest.TestCase):
     def test_all_simple_screens_are_real(self):
         all_screen_names={t for _,tabs in NAV_GROUPS for t in tabs}
         self.assertFalse(NavigationSidebar.SIMPLE_TABS-all_screen_names)
-        self.assertEqual(VERSION,'3.4.0')
+        self.assertEqual(VERSION,'3.6.0')
         self.assertIn(TAB_REVIEW,all_screen_names)
         self.assertIn(TAB_COMPLETION,all_screen_names)
 if __name__=='__main__':unittest.main()
