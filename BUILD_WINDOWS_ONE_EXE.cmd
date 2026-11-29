@@ -1,7 +1,7 @@
 @echo off
 setlocal EnableExtensions
 cd /d "%~dp0"
-title SND Save Studio v3.4 BETA - Build Single EXE
+title SND Save Studio v3.6 BETA - Build Single EXE
 
 echo This builds an UNSIGNED single-file EXE. Antivirus false positives may occur.
 echo A single EXE may start slower than the portable-folder version.

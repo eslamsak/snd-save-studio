@@ -1,17 +1,15 @@
-SND SAVE STUDIO v3.4 — EXPERIMENTAL BETA
+SND SAVE STUDIO v3.6 - EXPERIMENTAL BETA
 
-THIS PROGRAM IS NOT YET FINISHED OR FULLY TESTED. Back up your saves.
-
-WINDOWS — SIMPLE START:
-1. Install Python 3 with Tcl/Tk support from python.org.
+1. Install Python 3 for Windows with Tcl/Tk and the py launcher.
 2. Extract this folder outside the game installation.
-3. Double-click START_EDITOR.cmd. Approve local dependency installation the first time.
-4. Use Export Verified Copy instead of overwriting your original save.
+3. Double-click START_EDITOR.cmd. Approve local setup if prompted.
+4. Close the game. Back up both SlotData00.sav and SystemData.sav.
+5. Open a copy of your slot save and choose Organs, Equipment or Recipes.
+6. Click SAVE NEW COPY. Quick Add never overwrites your original.
 
-OPTIONAL EXE BUILD:
-- BUILD_WINDOWS_PORTABLE.cmd creates a Windows portable-folder build.
-- BUILD_WINDOWS_ONE_EXE.cmd creates an optional standalone EXE.
-- Builds are unsigned and not independently tested/scanned.
+Optional: BUILD_WINDOWS_PORTABLE.cmd or BUILD_WINDOWS_ONE_EXE.cmd.
+These build unsigned, unverified executables. Test and scan before sharing.
 
-Neither a verified 100%-complete save nor a precompiled EXE is supplied.
-Read docs/WINDOWS_INSTALL.md and docs/RELEASE_STATUS.md for details.
+Not finished or fully tested. Four-effect gear and receipt unlock behaviour
+are experimental. No verified 100% save or complete catalogue is included.
+Read README.md and docs/WINDOWS_INSTALL.md for details.

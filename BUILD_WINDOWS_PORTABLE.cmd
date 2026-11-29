@@ -1,7 +1,7 @@
 @echo off
 setlocal EnableExtensions
 cd /d "%~dp0"
-title SND Save Studio v3.4 BETA - Build Portable Windows Folder
+title SND Save Studio v3.6 BETA - Build Portable Windows Folder
 
 echo This builds an UNSIGNED portable app. It has NOT been independently scanned.
 echo Python 3 and internet access are required to install build dependencies.

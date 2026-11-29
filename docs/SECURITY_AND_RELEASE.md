@@ -7,11 +7,11 @@ It edits local encrypted UE-format save files *only on user request*. The app's 
 ## Safety controls
 
 - Stage edits in memory; no auto-write to original.
-- Export a new, non-overwriting `.sav` by default, with post-write crypto verification and parse.
+- Export a new, non-overwriting `.sav` by default, with pre-write parse plus post-write crypto and byte-identity verification.
 - Direct installation checks that source has not changed, verifies a timestamped backup, and requires explicit confirmation with `APPLY`.
 - Restore also checks save type and preserves another backup.
 - Experimental unlock or ID modifications remain advanced and may break progress.
-- Completion audit observes fields but cannot prove 100% completion.
+- Progression Studio compares saved records but cannot prove 100% completion. The experimental missing-organ import creates a separate copy, validates existing scalars and imports only selected observed organ identifiers; game acceptance remains unverified. Private reference saves and reports stay local.
 
 ## Nexus/Windows release process
 

@@ -1,10 +1,14 @@
 @echo off
 setlocal EnableExtensions
 cd /d "%~dp0"
-title SND Save Studio v3.4 BETA - Start
+title SND Save Studio v3.6 BETA - Start
 
-if not exist ".venv\Scripts\python.exe" (
-  echo SND Save Studio v3.4 BETA - First run
+if exist ".venv\Scripts\python.exe" (
+  ".venv\Scripts\python.exe" -c "import tkinter; from cryptography.hazmat.primitives.ciphers import Cipher" >nul 2>&1
+  if not errorlevel 1 goto launch
+)
+(
+  echo SND Save Studio v3.6 BETA - First run
   echo A local Python environment is required.
   echo You will be asked before any dependencies are installed.
   echo.
@@ -12,6 +16,7 @@ if not exist ".venv\Scripts\python.exe" (
   if errorlevel 1 goto failed
 )
 
+:launch
 ".venv\Scripts\python.exe" -m save_editor
 if errorlevel 1 goto failed
 exit /b 0

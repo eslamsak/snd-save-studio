@@ -1,4 +1,4 @@
-# Windows quick start — SND Save Studio v3.4 Public Beta
+# Windows quick start — SND Save Studio v3.6 Public Beta
 
 > Experimental / incomplete. The Windows application build and edited-save acceptance by the game have not yet been independently verified. **Always keep backups.**
 
@@ -47,3 +47,6 @@ Experimental abilities, unlocks and progression flags may not be valid. This too
 - **Python dependencies fail:** ensure internet is available for setup, check errors in the command window and rerun setup.
 - **EXE build fails:** start with the source launcher, run tests, inspect the error and do not claim a working Windows binary.
 - **Antivirus warning:** do not disable protection. Scan and report the exact warning and file hash.
+
+## Quick Add in v3.6
+After opening a slot save, use the Organs, Equipment and Recipes tabs. Add records to the in-memory workshop, then click Save New Copy. Open the exported copy to continue ordinary editing. Existing source files are never replaced by Quick Add. A reference save is optional and must have a compatible schema. No private sample is included.

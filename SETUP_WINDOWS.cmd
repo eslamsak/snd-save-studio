@@ -1,7 +1,7 @@
 @echo off
 setlocal EnableExtensions
 cd /d "%~dp0"
-title SND Save Studio v3.4 BETA - Setup
+title SND Save Studio v3.6 BETA - Setup
 
 echo Creates a local .venv folder and installs dependencies from PyPI.
 echo Needs Python 3 and internet access on first setup.

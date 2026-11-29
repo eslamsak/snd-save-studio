@@ -1,7 +1,7 @@
 # Folder structure (experimental beta)
 
 ```text
-SND_Save_Studio_v3.4/
+SND_Save_Studio_v3.6/
 │  START_EDITOR.cmd              <- Double-click to start (offers first-run setup)
 │  RUN_EDITOR.cmd                <- Alternative shortcut to START_EDITOR
 │  SETUP_WINDOWS.cmd             <- Installs Python dependencies locally

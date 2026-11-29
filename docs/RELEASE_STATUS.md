@@ -1,29 +1,25 @@
-# Public Beta — What works, what is still experimental
+# v3.6 Loot Workshop — experimental beta
 
-**Version:** 3.4 beta — source release. **Not finished.**
+**Not finished; not fully tested.** Windows builds, independent security checks and in-game acceptance are not verified.
 
-## Available in the current source
-- Visual Easy and Advanced workspaces, navigation icons and dashboard artwork.
-- Local save inspection, equipment and inventory editors, Field Atlas and read-only completion audit.
-- Staged changes, separate encrypted save export, post-write verification, backup-before-direct-install protection.
-- A double-click Windows CMD launcher and optional portable / one-file Windows EXE build scripts.
+## New in v3.6
+- Quick Add opens automatically for slot saves. Three simple tabs, readable dropdowns, one cumulative in-memory workshop and a persistent Save New Copy button.
+- Add 100 of every known missing organ or a selected organ with a chosen quantity. Existing amounts are untouched; known IDs are not a complete game catalogue.
+- Add known purchased receipt records individually or in bulk. Recipe availability is not established by the saved field alone.
+- Forge new gear from observed complete collected templates with eight known fields and no preset links. Retain recorded model, rarity, power, layer, state flags; clone only known serialized effect slots. Four distinct effects: four passives or three passives plus one compatible auto/native active. Fixed negative effect levels remain unchanged. Four slots and new combinations are experimental.
+- Original comic-style icons, rarity-coloured equipment cards, shorter display names and compact laptop layout. Prior editing and comparison workspaces remain available.
+- Receipt validation uses indexed path lookup; tag template validation is performed once per bulk append. Avoid repeat parsing after identical encrypted write verification (retained from v3.5).
 
-## Verified in the available development environment
-- Ten automated source tests passed locally on 28 November 2026 after adding the Windows launcher tests.
-- Source archive hygiene audit passed: no private `.sav` files, compiled executables, DLLs or nested archives.
-- The original parser/export implementation was tested against locally available save copies in earlier development; results do not prove compatibility with every game version.
+## Verified locally
+- 22 automated source tests passed. No personal saves included in the test suite.
+- Community earlier save: 13 missing organ IDs, 17 additional known purchased receipts, three equipment records (four passives, three passives + auto, three passives + native active). All old scalar values and original input bytes preserved; output re-encrypted, re-opened and verified.
+- Larger private 1.1 MB slot: 29 missing organs, 87 missing purchased receipts and all three four-effect presets verified in the same manner. Counts reflect the known catalogue plus optional reference, not total game content.
+- Bulk organs + receipts including load/parse: about 0.64 s on the community earlier slot; 2.03 s on the larger slot in one local run. Not a platform-independent performance claim.
+- GUI exercised on Linux Tk at 1020x700 and 1180x780; buttons and effect dropdowns visible. Native Windows layout is still pending.
 
-## NOT verified / not guaranteed
-- Windows portable and single-EXE binary builds have not been independently built/scanned/tested for this repository revision.
-- The current game's acceptance of all edited saves remains unverified.
-- Full completion, every story unlock, achievements, items and skills are **not** certified. The completion audit is read-only.
-- Compatibility with future patches, Steam cloud saves or other mod loaders is not guaranteed.
-- This project does not have a public redistribution licence or approval for game-derived reference identifiers/key yet; publishing the code does not establish those rights.
+## NOT verified
+- Actual game acceptance of new gear, four-skill stacking, receipt availability, all organs, full story completion or achievements.
+- Native Windows executable, antivirus scan, patch compatibility, cloud save behaviour and complete catalogues.
+- Rights to redistribute game-derived encryption/reference data. No unrestricted redistribution licence asserted.
 
-## How to help test
-1. Use a copy of your save; never supply a personal save publicly.
-2. Record game version and OS version.
-3. Report the reproducible steps, tool version, error text and whether the file remained readable.
-4. Do not upload screenshots showing private file paths or sensitive personal data.
-
-Feedback and contributions are welcome, but please do not represent this project as a finished, fully validated or malware-free release.
+Back up before testing. Report reproducible errors without uploading personal saves.
